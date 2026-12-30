@@ -1,0 +1,132 @@
+seeds=[0, 1, 2]  n_test/seed=[175, 175, 175]  llm=Qwen/Qwen2.5-7B-Instruct  finished in 18466s
+Pareto-optimal: fixed_direct, heuristic_routing, adaptive_rag_style, ladder3(l=0.0), ladder3(l=1.5), ladder3(l=2.0), gain_router(l=0.25), gain_router(l=2.0), gain_router_emb(l=0.0), gain_router_emb(l=0.25), gain_router_emb(l=2.0), proposed_emb(l=0.25), proposed_emb(l=0.75), proposed_emb(l=1.5), proposed_mlp(l=0.75), proposed_mlp(l=1.5), proposed_mlp(l=2.0), proposed_emb_mlp(l=0.25), proposed_emb_mlp(l=1.5), proposed_emb_mlp(l=2.0), proposed(l=2.0), abl_no_stop_loop(l=0.0), abl_no_stop_loop(l=2.0), abl_no_filter(l=0.25), abl_no_filter(l=1.5), abl_no_filter(l=2.0)
+
+--- lambda=0.0: oracle headroom over best fixed = +0.084 ---
+  fixed_direct           F1=0.204 cost=0.018 reward=0.204
+  fixed_basic            F1=0.609 cost=0.174 reward=0.609
+  fixed_moderate         F1=0.633 cost=0.449 reward=0.633
+  fixed_multi            F1=0.666 cost=1.005 reward=0.666
+  heuristic_routing      F1=0.637 cost=0.388 reward=0.637  vs best fixed: -0.029 [-0.056,-0.004] p=0.022
+  heuristic_with_stop_loop F1=0.681 cost=1.343 reward=0.681  vs best fixed: +0.015 [-0.011,+0.040] p=0.246
+  adaptive_rag_style     F1=0.558 cost=0.145 reward=0.558  vs best fixed: -0.108 [-0.145,-0.074] p=0.000
+  ladder                 F1=0.609 cost=0.192 reward=0.609  vs best fixed: -0.057 [-0.087,-0.029] p=0.000
+  ladder3                F1=0.685 cost=0.979 reward=0.685  vs best fixed: +0.019 [-0.009,+0.044] p=0.165
+  gain_router            F1=0.653 cost=0.745 reward=0.653  vs best fixed: -0.013 [-0.029,+0.003] p=0.107
+  gain_router_emb        F1=0.658 cost=0.735 reward=0.658  vs best fixed: -0.008 [-0.025,+0.008] p=0.307
+  gain_router_probe      F1=0.651 cost=0.818 reward=0.651  vs best fixed: -0.016 [-0.031,-0.000] p=0.048
+  gain_router_all        F1=0.653 cost=0.801 reward=0.653  vs best fixed: -0.013 [-0.030,+0.005] p=0.151
+  proposed_emb           F1=0.623 cost=0.306 reward=0.623  vs best fixed: -0.044 [-0.072,-0.017] p=0.000
+  proposed_mlp           F1=0.661 cost=1.067 reward=0.661  vs best fixed: -0.005 [-0.024,+0.015] p=0.608
+  proposed_emb_mlp       F1=0.662 cost=1.034 reward=0.662  vs best fixed: -0.004 [-0.025,+0.017] p=0.692
+  proposed               F1=0.626 cost=0.287 reward=0.626  vs best fixed: -0.041 [-0.069,-0.014] p=0.003
+  xrouter_style          F1=0.609 cost=0.192 reward=0.609  vs best fixed: -0.057 [-0.087,-0.029] p=0.000
+  abl_no_complexity      F1=0.609 cost=0.174 reward=0.609  vs best fixed: -0.057 [-0.087,-0.029] p=0.000
+  abl_no_stop_loop       F1=0.626 cost=0.248 reward=0.626  vs best fixed: -0.041 [-0.069,-0.014] p=0.003
+  abl_no_filter          F1=0.615 cost=0.230 reward=0.615  vs best fixed: -0.051 [-0.081,-0.024] p=0.000
+  abl_no_warm_start      F1=0.609 cost=0.174 reward=0.609  vs best fixed: -0.057 [-0.087,-0.029] p=0.000
+  abl_hard_labels        F1=0.609 cost=0.174 reward=0.609  vs best fixed: -0.057 [-0.087,-0.029] p=0.000
+--- lambda=0.25: oracle headroom over best fixed = +0.127 ---
+  fixed_direct           F1=0.204 cost=0.018 reward=0.199
+  fixed_basic            F1=0.609 cost=0.174 reward=0.566
+  fixed_moderate         F1=0.633 cost=0.449 reward=0.520
+  fixed_multi            F1=0.666 cost=1.005 reward=0.415
+  heuristic_routing      F1=0.637 cost=0.388 reward=0.540  vs best fixed: -0.025 [-0.042,-0.007] p=0.009
+  heuristic_with_stop_loop F1=0.681 cost=1.343 reward=0.346  vs best fixed: -0.220 [-0.248,-0.191] p=0.000
+  adaptive_rag_style     F1=0.558 cost=0.145 reward=0.522  vs best fixed: -0.043 [-0.066,-0.022] p=0.000
+  ladder                 F1=0.609 cost=0.192 reward=0.561  vs best fixed: -0.004 [-0.005,-0.004] p=0.000
+  ladder3                F1=0.561 cost=0.286 reward=0.490  vs best fixed: -0.076 [-0.107,-0.045] p=0.000
+  gain_router            F1=0.616 cost=0.221 reward=0.561  vs best fixed: -0.005 [-0.013,+0.005] p=0.357
+  gain_router_emb        F1=0.621 cost=0.233 reward=0.563  vs best fixed: -0.003 [-0.014,+0.009] p=0.643
+  gain_router_probe      F1=0.619 cost=0.252 reward=0.556  vs best fixed: -0.010 [-0.018,-0.001] p=0.035
+  gain_router_all        F1=0.618 cost=0.282 reward=0.548  vs best fixed: -0.018 [-0.029,-0.006] p=0.003
+  proposed_emb           F1=0.609 cost=0.174 reward=0.566  vs best fixed: +0.000 [+0.000,+0.000] p=0.754
+  proposed_mlp           F1=0.637 cost=0.405 reward=0.536  vs best fixed: -0.030 [-0.045,-0.015] p=0.000
+  proposed_emb_mlp       F1=0.628 cost=0.370 reward=0.536  vs best fixed: -0.030 [-0.043,-0.017] p=0.000
+  proposed               F1=0.609 cost=0.174 reward=0.566  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  xrouter_style          F1=0.609 cost=0.192 reward=0.561  vs best fixed: -0.004 [-0.005,-0.004] p=0.000
+  abl_no_complexity      F1=0.609 cost=0.174 reward=0.566  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_no_stop_loop       F1=0.609 cost=0.174 reward=0.566  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_no_filter          F1=0.612 cost=0.183 reward=0.567  vs best fixed: +0.001 [-0.006,+0.008] p=0.804
+  abl_no_warm_start      F1=0.609 cost=0.174 reward=0.566  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_hard_labels        F1=0.609 cost=0.174 reward=0.566  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+--- lambda=0.75: oracle headroom over best fixed = +0.118 ---
+  fixed_direct           F1=0.204 cost=0.018 reward=0.190
+  fixed_basic            F1=0.609 cost=0.174 reward=0.478
+  fixed_moderate         F1=0.633 cost=0.449 reward=0.296
+  fixed_multi            F1=0.666 cost=1.005 reward=-0.088
+  heuristic_routing      F1=0.637 cost=0.388 reward=0.346  vs best fixed: -0.132 [-0.157,-0.107] p=0.000
+  heuristic_with_stop_loop F1=0.681 cost=1.343 reward=-0.326  vs best fixed: -0.804 [-0.841,-0.767] p=0.000
+  adaptive_rag_style     F1=0.558 cost=0.145 reward=0.450  vs best fixed: -0.029 [-0.050,-0.008] p=0.007
+  ladder                 F1=0.609 cost=0.192 reward=0.465  vs best fixed: -0.013 [-0.014,-0.013] p=0.000
+  ladder3                F1=0.544 cost=0.254 reward=0.354  vs best fixed: -0.125 [-0.157,-0.090] p=0.000
+  gain_router            F1=0.603 cost=0.173 reward=0.474  vs best fixed: -0.005 [-0.011,+0.000] p=0.092
+  gain_router_emb        F1=0.605 cost=0.174 reward=0.475  vs best fixed: -0.003 [-0.009,+0.000] p=0.122
+  gain_router_probe      F1=0.603 cost=0.191 reward=0.460  vs best fixed: -0.019 [-0.026,-0.013] p=0.000
+  gain_router_all        F1=0.605 cost=0.192 reward=0.461  vs best fixed: -0.017 [-0.023,-0.013] p=0.000
+  proposed_emb           F1=0.607 cost=0.173 reward=0.477  vs best fixed: -0.001 [-0.005,+0.001] p=0.761
+  proposed_mlp           F1=0.603 cost=0.173 reward=0.474  vs best fixed: -0.005 [-0.011,+0.000] p=0.088
+  proposed_emb_mlp       F1=0.605 cost=0.174 reward=0.474  vs best fixed: -0.005 [-0.010,-0.000] p=0.019
+  proposed               F1=0.605 cost=0.174 reward=0.475  vs best fixed: -0.003 [-0.008,+0.000] p=0.295
+  xrouter_style          F1=0.609 cost=0.192 reward=0.465  vs best fixed: -0.013 [-0.014,-0.013] p=0.000
+  abl_no_complexity      F1=0.609 cost=0.174 reward=0.478  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_no_stop_loop       F1=0.605 cost=0.174 reward=0.475  vs best fixed: -0.003 [-0.008,+0.000] p=0.295
+  abl_no_filter          F1=0.605 cost=0.174 reward=0.475  vs best fixed: -0.004 [-0.009,+0.000] p=0.113
+  abl_no_warm_start      F1=0.609 cost=0.174 reward=0.478  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_hard_labels        F1=0.609 cost=0.174 reward=0.478  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+--- lambda=1.5: oracle headroom over best fixed = +0.151 ---
+  fixed_direct           F1=0.204 cost=0.018 reward=0.177
+  fixed_basic            F1=0.609 cost=0.174 reward=0.348
+  fixed_moderate         F1=0.633 cost=0.449 reward=-0.041
+  fixed_multi            F1=0.666 cost=1.005 reward=-0.842
+  heuristic_routing      F1=0.637 cost=0.388 reward=0.055  vs best fixed: -0.292 [-0.335,-0.251] p=0.000
+  heuristic_with_stop_loop F1=0.681 cost=1.343 reward=-1.333  vs best fixed: -1.681 [-1.739,-1.623] p=0.000
+  adaptive_rag_style     F1=0.558 cost=0.145 reward=0.341  vs best fixed: -0.007 [-0.028,+0.014] p=0.527
+  ladder                 F1=0.557 cost=0.151 reward=0.331  vs best fixed: -0.017 [-0.037,+0.005] p=0.142
+  ladder3                F1=0.397 cost=0.111 reward=0.230  vs best fixed: -0.118 [-0.153,-0.083] p=0.000
+  gain_router            F1=0.588 cost=0.167 reward=0.337  vs best fixed: -0.010 [-0.021,-0.000] p=0.040
+  gain_router_emb        F1=0.585 cost=0.165 reward=0.338  vs best fixed: -0.010 [-0.020,-0.001] p=0.023
+  gain_router_probe      F1=0.593 cost=0.188 reward=0.311  vs best fixed: -0.037 [-0.047,-0.027] p=0.000
+  gain_router_all        F1=0.587 cost=0.187 reward=0.307  vs best fixed: -0.041 [-0.052,-0.032] p=0.000
+  proposed_emb           F1=0.601 cost=0.170 reward=0.345  vs best fixed: -0.002 [-0.010,+0.003] p=0.487
+  proposed_mlp           F1=0.597 cost=0.165 reward=0.350  vs best fixed: +0.002 [-0.010,+0.016] p=0.750
+  proposed_emb_mlp       F1=0.586 cost=0.161 reward=0.345  vs best fixed: -0.003 [-0.017,+0.011] p=0.659
+  proposed               F1=0.600 cost=0.172 reward=0.343  vs best fixed: -0.005 [-0.012,+0.001] p=0.117
+  xrouter_style          F1=0.609 cost=0.192 reward=0.321  vs best fixed: -0.027 [-0.027,-0.026] p=0.000
+  abl_no_complexity      F1=0.609 cost=0.174 reward=0.348  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_no_stop_loop       F1=0.600 cost=0.172 reward=0.343  vs best fixed: -0.005 [-0.012,+0.001] p=0.117
+  abl_no_filter          F1=0.601 cost=0.170 reward=0.345  vs best fixed: -0.002 [-0.010,+0.004] p=0.531
+  abl_no_warm_start      F1=0.609 cost=0.174 reward=0.348  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_hard_labels        F1=0.609 cost=0.174 reward=0.348  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+--- lambda=2.0: oracle headroom over best fixed = +0.180 ---
+  fixed_direct           F1=0.204 cost=0.018 reward=0.168
+  fixed_basic            F1=0.609 cost=0.174 reward=0.261
+  fixed_moderate         F1=0.633 cost=0.449 reward=-0.266
+  fixed_multi            F1=0.666 cost=1.005 reward=-1.344
+  heuristic_routing      F1=0.637 cost=0.388 reward=-0.138  vs best fixed: -0.399 [-0.454,-0.345] p=0.000
+  heuristic_with_stop_loop F1=0.681 cost=1.343 reward=-2.005  vs best fixed: -2.265 [-2.342,-2.190] p=0.000
+  adaptive_rag_style     F1=0.558 cost=0.145 reward=0.269  vs best fixed: +0.008 [-0.014,+0.029] p=0.474
+  ladder                 F1=0.541 cost=0.146 reward=0.250  vs best fixed: -0.011 [-0.033,+0.013] p=0.387
+  ladder3                F1=0.231 cost=0.032 reward=0.167  vs best fixed: -0.094 [-0.135,-0.054] p=0.000
+  gain_router            F1=0.554 cost=0.145 reward=0.265  vs best fixed: +0.004 [-0.016,+0.023] p=0.665
+  gain_router_emb        F1=0.536 cost=0.142 reward=0.252  vs best fixed: -0.008 [-0.029,+0.011] p=0.363
+  gain_router_probe      F1=0.541 cost=0.174 reward=0.192  vs best fixed: -0.069 [-0.090,-0.049] p=0.000
+  gain_router_all        F1=0.550 cost=0.176 reward=0.199  vs best fixed: -0.062 [-0.082,-0.043] p=0.000
+  proposed_emb           F1=0.572 cost=0.158 reward=0.256  vs best fixed: -0.005 [-0.019,+0.010] p=0.523
+  proposed_mlp           F1=0.568 cost=0.149 reward=0.270  vs best fixed: +0.009 [-0.010,+0.028] p=0.382
+  proposed_emb_mlp       F1=0.559 cost=0.145 reward=0.268  vs best fixed: +0.007 [-0.013,+0.028] p=0.502
+  proposed               F1=0.579 cost=0.158 reward=0.263  vs best fixed: +0.003 [-0.011,+0.017] p=0.708
+  xrouter_style          F1=0.609 cost=0.192 reward=0.225  vs best fixed: -0.036 [-0.036,-0.035] p=0.000
+  abl_no_complexity      F1=0.609 cost=0.174 reward=0.261  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_no_stop_loop       F1=0.579 cost=0.158 reward=0.263  vs best fixed: +0.003 [-0.011,+0.017] p=0.708
+  abl_no_filter          F1=0.575 cost=0.156 reward=0.263  vs best fixed: +0.003 [-0.012,+0.017] p=0.717
+  abl_no_warm_start      F1=0.609 cost=0.174 reward=0.261  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_hard_labels        F1=0.609 cost=0.174 reward=0.261  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+
+by hops (proposed vs fixed_multi):
+  hops=1 n=150: proposed F1=0.717 cost=0.190 | multi F1=0.722 cost=0.940
+  hops=2 n=375: proposed F1=0.561 cost=0.167 | multi F1=0.644 cost=1.031
+
+RQ4 - does the ranking of methods depend on how cost is measured? (Kendall tau of the method ranking vs the default cost model; 1 = same ranking)
+  lambda=0.25: tau vs default: calls_only=+0.80, tokens_only=+0.86, latency_only=+0.91 | best method: default=abl_no_filter, calls_only=abl_no_filter, tokens_only=proposed_emb, latency_only=abl_no_filter
+  lambda=0.75: tau vs default: calls_only=+0.76, tokens_only=+0.95, latency_only=+0.93 | best method: default=fixed_basic, calls_only=fixed_basic, tokens_only=fixed_basic, latency_only=fixed_basic
+  lambda=1.5: tau vs default: calls_only=+0.67, tokens_only=+0.89, latency_only=+0.85 | best method: default=proposed_mlp, calls_only=ladder, tokens_only=fixed_basic, latency_only=fixed_basic

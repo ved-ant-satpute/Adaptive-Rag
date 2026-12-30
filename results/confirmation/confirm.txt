@@ -1,0 +1,4 @@
+CONFIRMATION on 1500 new questions, lambda=1.5: router reward 0.209; tiers {'BASIC': 1188, 'DIRECT': 312}
+  vs global_fixed: +0.025 [+0.013,+0.037]  by dataset hotpotqa:+0.044 squad:-0.015
+  vs per_dataset_fixed: -0.004 [-0.022,+0.014]  by dataset hotpotqa:+0.002 squad:-0.015
+RESULT: NOT CONFIRMED

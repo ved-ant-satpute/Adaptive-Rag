@@ -1,0 +1,47 @@
+% Table 1: reward (F1 - lambda*cost) at each lambda, mean +- sd over 2 seeds; bold = best per column
+
+\begin{table}[t]\centering\small\begin{tabular}{lccccc}\toprule
+Method & $\lambda$=0.0 & $\lambda$=0.25 & $\lambda$=0.75 & $\lambda$=1.5 & $\lambda$=2.0 \\ \midrule
+fixed\_direct & 0.203$\pm$0.018 & 0.198$\pm$0.018 & 0.189$\pm$0.018 & 0.174$\pm$0.018 & 0.164$\pm$0.018 \\
+fixed\_basic & 0.613$\pm$0.012 & \textbf{0.568$\pm$0.012} & \textbf{0.478$\pm$0.012} & 0.344$\pm$0.012 & 0.254$\pm$0.011 \\
+fixed\_moderate & 0.639$\pm$0.000 & 0.523$\pm$0.001 & 0.290$\pm$0.001 & -0.059$\pm$0.003 & -0.291$\pm$0.003 \\
+fixed\_multi & 0.663$\pm$0.029 & 0.393$\pm$0.023 & -0.148$\pm$0.011 & -0.960$\pm$0.006 & -1.500$\pm$0.018 \\
+heuristic\_routing & 0.633$\pm$0.011 & 0.529$\pm$0.013 & 0.322$\pm$0.018 & 0.011$\pm$0.025 & -0.197$\pm$0.029 \\
+adaptive\_rag\_style & 0.565$\pm$0.021 & 0.528$\pm$0.021 & 0.453$\pm$0.020 & 0.341$\pm$0.020 & \textbf{0.266$\pm$0.019} \\
+ladder & 0.615$\pm$0.010 & 0.565$\pm$0.010 & 0.467$\pm$0.009 & 0.311$\pm$0.001 & 0.225$\pm$0.014 \\
+gain\_router & \textbf{0.665$\pm$0.015} & 0.568$\pm$0.016 & 0.476$\pm$0.010 & \textbf{0.344$\pm$0.014} & 0.255$\pm$0.014 \\
+gain\_router\_emb & 0.664$\pm$0.011 & 0.567$\pm$0.019 & 0.477$\pm$0.015 & 0.341$\pm$0.035 & 0.240$\pm$0.024 \\
+gain\_router\_hidden & 0.663$\pm$0.024 & 0.563$\pm$0.016 & 0.467$\pm$0.017 & 0.322$\pm$0.031 & 0.231$\pm$0.029 \\
+proposed\_mlp & 0.656$\pm$0.016 & 0.559$\pm$0.009 & \textbf{0.478$\pm$0.012} & 0.341$\pm$0.011 & 0.263$\pm$0.021 \\
+proposed & 0.644$\pm$0.015 & 0.568$\pm$0.012 & \textbf{0.478$\pm$0.012} & 0.341$\pm$0.008 & 0.253$\pm$0.013 \\
+\bottomrule\end{tabular}\caption{Test reward $F_1-\lambda\cdot$Cost (higher is better), mean$\pm$sd over seeds.}\label{tab:reward}\end{table}
+
+% Table 2: quality and cost at lambda=0.75
+\begin{table}[t]\centering\small\begin{tabular}{lccc}\toprule Method & F1 & Cost & Reward \\ \midrule
+fixed\_direct & 0.203$\pm$0.018 & 0.020$\pm$0.000 & 0.189$\pm$0.018 \\
+fixed\_basic & 0.613$\pm$0.012 & 0.179$\pm$0.000 & 0.478$\pm$0.012 \\
+fixed\_moderate & 0.639$\pm$0.000 & 0.465$\pm$0.001 & 0.290$\pm$0.001 \\
+fixed\_multi & 0.663$\pm$0.029 & 1.082$\pm$0.024 & -0.148$\pm$0.011 \\
+heuristic\_routing & 0.633$\pm$0.011 & 0.415$\pm$0.009 & 0.322$\pm$0.018 \\
+adaptive\_rag\_style & 0.565$\pm$0.021 & 0.150$\pm$0.001 & 0.453$\pm$0.020 \\
+ladder & 0.615$\pm$0.010 & 0.197$\pm$0.002 & 0.467$\pm$0.009 \\
+gain\_router & 0.610$\pm$0.010 & 0.178$\pm$0.000 & 0.476$\pm$0.010 \\
+gain\_router\_emb & 0.610$\pm$0.015 & 0.177$\pm$0.001 & 0.477$\pm$0.015 \\
+gain\_router\_hidden & 0.608$\pm$0.017 & 0.188$\pm$0.001 & 0.467$\pm$0.017 \\
+proposed\_mlp & 0.613$\pm$0.012 & 0.179$\pm$0.000 & 0.478$\pm$0.012 \\
+proposed & 0.613$\pm$0.012 & 0.179$\pm$0.000 & 0.478$\pm$0.012 \\
+\bottomrule\end{tabular}\caption{Quality--cost at $\lambda=0.75$.}\label{tab:main}\end{table}
+
+% Table 3: paired difference to the best FIXED tier (chosen on validation); CI = 95% paired bootstrap over test queries
+\begin{table}[t]\centering\small\begin{tabular}{lccccc}\toprule
+Method & $\lambda$=0.0 & $\lambda$=0.25 & $\lambda$=0.75 & $\lambda$=1.5 & $\lambda$=2.0 \\ \midrule
+heuristic\_routing & -0.030 & -0.039$^{\dagger}$ & -0.156$^{\dagger}$ & -0.333$^{\dagger}$ & -0.451$^{\dagger}$ \\
+adaptive\_rag\_style & -0.098$^{\dagger}$ & -0.040$^{\dagger}$ & -0.025$^{\dagger}$ & -0.003 & +0.012 \\
+ladder & -0.048$^{\dagger}$ & -0.003 & -0.012$^{\dagger}$ & -0.033$^{\dagger}$ & -0.029 \\
+gain\_router & +0.002 & -0.000 & -0.002 & +0.001 & +0.001 \\
+gain\_router\_emb & +0.001 & -0.001 & -0.001 & -0.003 & -0.015 \\
+gain\_router\_hidden & +0.000 & -0.005 & -0.011$^{\dagger}$ & -0.022$^{\dagger}$ & -0.023 \\
+proposed\_mlp & -0.007 & -0.009 & +0.000 & -0.002 & +0.008 \\
+proposed & -0.019 & -0.000 & +0.000 & -0.003 & -0.002 \\
+\midrule Oracle headroom & +0.091 & +0.126 & +0.119 & +0.149 & +0.178 \\
+\bottomrule\end{tabular}\caption{Reward difference to the best fixed tier. $^*$ CI above 0, $^\dagger$ CI below 0. Oracle headroom is the gain of a perfect per-query router (upper bound).}\label{tab:paired}\end{table}

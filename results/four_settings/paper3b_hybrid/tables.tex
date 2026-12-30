@@ -1,0 +1,62 @@
+% Table 1: reward (F1 - lambda*cost) at each lambda, mean +- sd over 3 seeds; bold = best per column
+
+\begin{table}[t]\centering\small\begin{tabular}{lccccc}\toprule
+Method & $\lambda$=0.0 & $\lambda$=0.25 & $\lambda$=0.75 & $\lambda$=1.5 & $\lambda$=2.0 \\ \midrule
+fixed\_direct & 0.216$\pm$0.012 & 0.211$\pm$0.012 & 0.201$\pm$0.012 & 0.186$\pm$0.012 & 0.176$\pm$0.012 \\
+fixed\_basic & 0.556$\pm$0.009 & \textbf{0.505$\pm$0.010} & 0.402$\pm$0.011 & 0.247$\pm$0.013 & 0.144$\pm$0.015 \\
+fixed\_moderate & \textbf{0.581$\pm$0.005} & 0.452$\pm$0.008 & 0.195$\pm$0.013 & -0.192$\pm$0.020 & -0.449$\pm$0.025 \\
+fixed\_multi & 0.547$\pm$0.027 & 0.287$\pm$0.028 & -0.235$\pm$0.029 & -1.017$\pm$0.031 & -1.538$\pm$0.033 \\
+heuristic\_routing & 0.546$\pm$0.012 & 0.443$\pm$0.019 & 0.235$\pm$0.034 & -0.075$\pm$0.056 & -0.283$\pm$0.070 \\
+adaptive\_rag\_style & 0.529$\pm$0.013 & 0.488$\pm$0.013 & 0.407$\pm$0.013 & 0.286$\pm$0.014 & \textbf{0.204$\pm$0.014} \\
+ladder & 0.554$\pm$0.010 & 0.501$\pm$0.011 & 0.404$\pm$0.005 & 0.267$\pm$0.019 & 0.181$\pm$0.005 \\
+gain\_router & 0.573$\pm$0.005 & 0.495$\pm$0.007 & 0.394$\pm$0.018 & \textbf{0.289$\pm$0.012} & 0.178$\pm$0.007 \\
+gain\_router\_emb & 0.572$\pm$0.014 & 0.492$\pm$0.008 & 0.410$\pm$0.013 & 0.281$\pm$0.023 & 0.195$\pm$0.008 \\
+gain\_router\_hidden & 0.566$\pm$0.005 & 0.496$\pm$0.016 & \textbf{0.417$\pm$0.006} & 0.270$\pm$0.017 & 0.187$\pm$0.011 \\
+proposed\_mlp & 0.572$\pm$0.008 & 0.477$\pm$0.012 & 0.401$\pm$0.013 & 0.282$\pm$0.008 & 0.173$\pm$0.010 \\
+proposed & 0.562$\pm$0.012 & 0.504$\pm$0.010 & 0.399$\pm$0.011 & 0.265$\pm$0.025 & 0.158$\pm$0.024 \\
+abl\_no\_complexity & 0.556$\pm$0.009 & \textbf{0.505$\pm$0.010} & 0.402$\pm$0.011 & 0.247$\pm$0.013 & 0.164$\pm$0.015 \\
+abl\_no\_stop\_loop & 0.565$\pm$0.014 & 0.501$\pm$0.007 & 0.401$\pm$0.015 & 0.272$\pm$0.030 & 0.167$\pm$0.010 \\
+abl\_no\_filter & 0.556$\pm$0.009 & \textbf{0.505$\pm$0.010} & 0.400$\pm$0.011 & 0.274$\pm$0.014 & 0.172$\pm$0.012 \\
+abl\_no\_warm\_start & 0.556$\pm$0.009 & \textbf{0.505$\pm$0.010} & 0.402$\pm$0.011 & 0.238$\pm$0.009 & 0.150$\pm$0.021 \\
+abl\_hard\_labels & 0.549$\pm$0.013 & 0.501$\pm$0.017 & 0.399$\pm$0.015 & 0.254$\pm$0.022 & 0.168$\pm$0.011 \\
+\bottomrule\end{tabular}\caption{Test reward $F_1-\lambda\cdot$Cost (higher is better), mean$\pm$sd over seeds.}\label{tab:reward}\end{table}
+
+% Table 2: quality and cost at lambda=0.75
+\begin{table}[t]\centering\small\begin{tabular}{lccc}\toprule Method & F1 & Cost & Reward \\ \midrule
+fixed\_direct & 0.216$\pm$0.012 & 0.020$\pm$0.000 & 0.201$\pm$0.012 \\
+fixed\_basic & 0.556$\pm$0.009 & 0.206$\pm$0.003 & 0.402$\pm$0.011 \\
+fixed\_moderate & 0.581$\pm$0.005 & 0.515$\pm$0.010 & 0.195$\pm$0.013 \\
+fixed\_multi & 0.547$\pm$0.027 & 1.043$\pm$0.004 & -0.235$\pm$0.029 \\
+heuristic\_routing & 0.546$\pm$0.012 & 0.415$\pm$0.029 & 0.235$\pm$0.034 \\
+adaptive\_rag\_style & 0.529$\pm$0.013 & 0.162$\pm$0.002 & 0.407$\pm$0.013 \\
+ladder & 0.538$\pm$0.018 & 0.179$\pm$0.024 & 0.404$\pm$0.005 \\
+gain\_router & 0.539$\pm$0.020 & 0.193$\pm$0.004 & 0.394$\pm$0.018 \\
+gain\_router\_emb & 0.556$\pm$0.015 & 0.195$\pm$0.007 & 0.410$\pm$0.013 \\
+gain\_router\_hidden & 0.566$\pm$0.006 & 0.198$\pm$0.005 & 0.417$\pm$0.006 \\
+proposed\_mlp & 0.544$\pm$0.014 & 0.190$\pm$0.003 & 0.401$\pm$0.013 \\
+proposed & 0.549$\pm$0.013 & 0.201$\pm$0.009 & 0.399$\pm$0.011 \\
+abl\_no\_complexity & 0.556$\pm$0.009 & 0.206$\pm$0.003 & 0.402$\pm$0.011 \\
+abl\_no\_stop\_loop & 0.549$\pm$0.014 & 0.198$\pm$0.009 & 0.401$\pm$0.015 \\
+abl\_no\_filter & 0.553$\pm$0.007 & 0.204$\pm$0.005 & 0.400$\pm$0.011 \\
+abl\_no\_warm\_start & 0.556$\pm$0.009 & 0.206$\pm$0.003 & 0.402$\pm$0.011 \\
+abl\_hard\_labels & 0.538$\pm$0.006 & 0.186$\pm$0.017 & 0.399$\pm$0.015 \\
+\bottomrule\end{tabular}\caption{Quality--cost at $\lambda=0.75$.}\label{tab:main}\end{table}
+
+% Table 3: paired difference to the best FIXED tier (chosen on validation); CI = 95% paired bootstrap over test queries
+\begin{table}[t]\centering\small\begin{tabular}{lccccc}\toprule
+Method & $\lambda$=0.0 & $\lambda$=0.25 & $\lambda$=0.75 & $\lambda$=1.5 & $\lambda$=2.0 \\ \midrule
+heuristic\_routing & -0.034$^{\dagger}$ & -0.062$^{\dagger}$ & -0.166$^{\dagger}$ & -0.323$^{\dagger}$ & -0.447$^{\dagger}$ \\
+adaptive\_rag\_style & -0.052$^{\dagger}$ & -0.016 & +0.005 & +0.038$^{*}$ & +0.041$^{*}$ \\
+ladder & -0.027$^{\dagger}$ & -0.004 & +0.002 & +0.020 & +0.017 \\
+gain\_router & -0.008 & -0.010 & -0.008 & +0.042$^{*}$ & +0.015 \\
+gain\_router\_emb & -0.009 & -0.013 & +0.008 & +0.033$^{*}$ & +0.031 \\
+gain\_router\_hidden & -0.015 & -0.009 & +0.015$^{*}$ & +0.023 & +0.024 \\
+proposed\_mlp & -0.009 & -0.028$^{\dagger}$ & -0.001 & +0.034$^{*}$ & +0.009 \\
+proposed & -0.019 & -0.001 & -0.003 & +0.018$^{*}$ & -0.006 \\
+abl\_no\_complexity & -0.025 & +0.000 & +0.000 & +0.000 & +0.000 \\
+abl\_no\_stop\_loop & -0.016 & -0.003 & -0.001 & +0.024$^{*}$ & +0.003 \\
+abl\_no\_filter & -0.025 & +0.000 & -0.002 & +0.027$^{*}$ & +0.008 \\
+abl\_no\_warm\_start & -0.025 & +0.000 & +0.000 & -0.009 & -0.013 \\
+abl\_hard\_labels & -0.032$^{\dagger}$ & -0.004 & -0.003 & +0.007 & +0.005 \\
+\midrule Oracle headroom & +0.104 & +0.126 & +0.136 & +0.187 & +0.214 \\
+\bottomrule\end{tabular}\caption{Reward difference to the best fixed tier. $^*$ CI above 0, $^\dagger$ CI below 0. Oracle headroom is the gain of a perfect per-query router (upper bound).}\label{tab:paired}\end{table}

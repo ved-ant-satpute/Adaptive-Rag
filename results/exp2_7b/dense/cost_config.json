@@ -1,0 +1,1 @@
+{"weights": {"agent": 0.25, "retrieval": 0.25, "tokens": 0.4, "latency": 0.1}, "scales": {"agent": 3.1, "retrieval": 2.7, "tokens": 2983.25, "latency": 5.751505}}

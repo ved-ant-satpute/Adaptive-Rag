@@ -1,0 +1,180 @@
+WITHIN-DATASET CHECK (router minus best fixed tier PER DATASET; feature costs charged; Holm over all comparisons)
+--- lambda=0.0: global best fixed 0.580 | per-dataset rule 0.585 | oracle 0.684
+   tuned:all                      -0.017 [-0.031,-0.005]
+   ridge:all                      -0.018 [-0.033,-0.003]
+   tuned:complexity               -0.018 [-0.032,-0.005]
+   tuned:complexity+emb           -0.018 [-0.031,-0.005]
+   ridge:complexity+emb           -0.019 [-0.034,-0.004]
+   ridge:complexity               -0.019 [-0.033,-0.005]
+   knn:all                        -0.021 [-0.037,-0.005]
+   tuned:complexity+probes        -0.022 [-0.036,-0.007]
+   knn:complexity+probes          -0.022 [-0.038,-0.005]
+   knn:complexity+emb             -0.022 [-0.038,-0.006]
+   tuned:complexity+hidden16      -0.022 [-0.039,-0.005]
+   knn:complexity                 -0.023 [-0.041,-0.007]
+   knn:complexity+hidden16        -0.024 [-0.042,-0.007]
+   ridge:complexity+probes        -0.025 [-0.038,-0.011]
+   ridge:complexity+hidden16      -0.026 [-0.042,-0.010]
+   tuned:all+hidden16             -0.026 [-0.041,-0.013]
+   ridge:complexity+hidden8       -0.026 [-0.042,-0.011]
+   knn:complexity+hidden8         -0.031 [-0.049,-0.012]
+   knn:all+hidden16               -0.031 [-0.051,-0.013]
+   tuned:complexity+hidden8       -0.031 [-0.049,-0.014]
+   ridge:all+hidden16             -0.032 [-0.051,-0.014]
+--- lambda=0.25: global best fixed 0.496 | per-dataset rule 0.491 | oracle 0.630
+   knn:complexity+hidden16        +0.000 [-0.011,+0.011]
+   tuned:complexity+emb           -0.002 [-0.009,+0.005]
+   knn:complexity+hidden8         -0.002 [-0.013,+0.010]
+   tuned:complexity               -0.002 [-0.009,+0.005]
+   ridge:complexity+emb           -0.004 [-0.014,+0.006]
+   knn:complexity+emb             -0.005 [-0.016,+0.005]
+   ridge:complexity               -0.006 [-0.012,-0.000]
+   tuned:complexity+hidden8       -0.007 [-0.016,+0.003]
+   tuned:complexity+probes        -0.007 [-0.014,-0.000]
+   knn:complexity                 -0.008 [-0.018,+0.001]
+   tuned:complexity+hidden16      -0.009 [-0.019,+0.001]
+   ridge:complexity+probes        -0.010 [-0.015,-0.005]
+   ridge:all                      -0.011 [-0.020,-0.000]
+   ridge:complexity+hidden8       -0.011 [-0.023,+0.003]
+   tuned:all+hidden16             -0.011 [-0.018,-0.005]
+   tuned:all                      -0.013 [-0.020,-0.007]
+   knn:complexity+probes          -0.014 [-0.025,-0.003]
+   knn:all+hidden16               -0.014 [-0.024,-0.005]
+   knn:all                        -0.015 [-0.026,-0.006]
+   ridge:complexity+hidden16      -0.016 [-0.029,-0.004]
+   ridge:all+hidden16             -0.023 [-0.036,-0.010]
+--- lambda=0.75: global best fixed 0.392 | per-dataset rule 0.392 | oracle 0.536
+   knn:complexity                 +0.010 [-0.003,+0.024]
+   knn:complexity+emb             +0.009 [-0.001,+0.020]
+   tuned:complexity               +0.009 [-0.001,+0.018]
+   knn:complexity+hidden8         +0.005 [-0.007,+0.019]
+   tuned:complexity+emb           +0.005 [-0.004,+0.014]
+   ridge:complexity               +0.005 [-0.005,+0.015]
+   ridge:complexity+emb           +0.004 [-0.007,+0.015]
+   tuned:complexity+hidden8       +0.002 [-0.011,+0.015]
+   ridge:complexity+hidden8       +0.002 [-0.012,+0.015]
+   knn:complexity+hidden16        -0.001 [-0.012,+0.011]
+   ridge:complexity+hidden16      -0.001 [-0.015,+0.013]
+   tuned:complexity+hidden16      -0.005 [-0.016,+0.006]
+   knn:all                        -0.008 [-0.016,+0.001]
+   tuned:complexity+probes        -0.010 [-0.018,-0.001]
+   tuned:all                      -0.012 [-0.017,-0.005]
+   knn:complexity+probes          -0.013 [-0.023,-0.003]
+   ridge:all                      -0.015 [-0.024,-0.006]
+   ridge:complexity+probes        -0.017 [-0.021,-0.013]
+   knn:all+hidden16               -0.021 [-0.028,-0.013]
+   tuned:all+hidden16             -0.026 [-0.030,-0.021]
+   ridge:all+hidden16             -0.031 [-0.042,-0.021]
+--- lambda=1.5: global best fixed 0.237 | per-dataset rule 0.224 | oracle 0.428
+   ridge:complexity               +0.037 [+0.017,+0.056]  SIGNIFICANT
+   tuned:complexity               +0.037 [+0.018,+0.055]  SIGNIFICANT
+   tuned:complexity+emb           +0.033 [+0.014,+0.049]  SIGNIFICANT
+   knn:complexity                 +0.033 [+0.014,+0.051]
+   ridge:complexity+emb           +0.032 [+0.015,+0.051]
+   knn:complexity+hidden8         +0.031 [+0.013,+0.049]
+   ridge:complexity+hidden8       +0.030 [+0.010,+0.049]
+   tuned:complexity+hidden8       +0.029 [+0.011,+0.047]
+   knn:complexity+emb             +0.028 [+0.011,+0.045]
+   ridge:complexity+hidden16      +0.025 [+0.006,+0.045]
+   knn:complexity+hidden16        +0.025 [+0.005,+0.044]
+   tuned:complexity+hidden16      +0.024 [+0.005,+0.041]
+   tuned:complexity+probes        -0.008 [-0.029,+0.012]
+   knn:complexity+probes          -0.008 [-0.027,+0.011]
+   ridge:complexity+probes        -0.012 [-0.032,+0.007]
+   knn:all                        -0.013 [-0.032,+0.006]
+   ridge:all                      -0.015 [-0.034,+0.004]
+   tuned:all                      -0.016 [-0.034,+0.005]
+   knn:all+hidden16               -0.030 [-0.050,-0.010]
+   ridge:all+hidden16             -0.035 [-0.054,-0.015]
+   tuned:all+hidden16             -0.036 [-0.054,-0.017]
+--- lambda=2.0: global best fixed 0.168 | per-dataset rule 0.195 | oracle 0.369
+   knn:complexity                 -0.017 [-0.041,+0.005]
+   ridge:complexity+emb           -0.020 [-0.040,+0.002]
+   ridge:complexity+hidden8       -0.020 [-0.043,+0.004]
+   tuned:complexity+hidden8       -0.024 [-0.046,-0.001]
+   knn:complexity+emb             -0.024 [-0.044,-0.003]
+   ridge:complexity+hidden16      -0.025 [-0.047,-0.002]
+   knn:complexity+hidden16        -0.026 [-0.049,-0.003]
+   knn:complexity+hidden8         -0.027 [-0.049,-0.004]
+   tuned:complexity               -0.028 [-0.047,-0.009]
+   ridge:complexity               -0.029 [-0.053,-0.006]
+   tuned:complexity+hidden16      -0.030 [-0.053,-0.008]
+   tuned:complexity+emb           -0.033 [-0.053,-0.013]
+   tuned:complexity+probes        -0.088 [-0.116,-0.058]
+   knn:complexity+probes          -0.089 [-0.114,-0.060]
+   ridge:complexity+probes        -0.089 [-0.117,-0.061]
+   ridge:all                      -0.096 [-0.122,-0.066]
+   knn:all                        -0.096 [-0.125,-0.068]
+   tuned:all                      -0.096 [-0.127,-0.069]
+   knn:all+hidden16               -0.117 [-0.144,-0.089]
+   tuned:all+hidden16             -0.119 [-0.147,-0.091]
+   ridge:all+hidden16             -0.122 [-0.150,-0.094]
+SUMMARY: 3 comparisons beat the per-dataset rule after Holm.
+
+PRIMARY ROUTER, by dataset (by-dataset intervals are pointwise, not multiplicity-adjusted)
+  lambda=0.0: -0.031 [-0.049,-0.014] | hotpotqa -0.044 [-0.065,-0.020]  squad -0.007 [-0.029,+0.016]
+  lambda=0.25: -0.007 [-0.016,+0.003] | hotpotqa -0.004 [-0.018,+0.010]  squad -0.013 [-0.020,-0.006]
+  lambda=0.75: +0.002 [-0.011,+0.015] | hotpotqa +0.009 [-0.010,+0.029]  squad -0.011 [-0.015,-0.009]
+  lambda=1.5: +0.029 [+0.011,+0.047] | hotpotqa +0.056 [+0.030,+0.083]  squad -0.026 [-0.037,-0.016]
+  lambda=2.0: -0.024 [-0.046,-0.001] | hotpotqa -0.024 [-0.053,+0.005]  squad -0.023 [-0.054,+0.004]
+
+SECONDARY: label_aware
+  lambda=0.0: -0.022 [-0.036,-0.009] | hotpotqa -0.029 [-0.048,-0.011]  squad -0.007 [-0.024,+0.010]
+  lambda=0.25: -0.002 [-0.015,+0.011] | hotpotqa -0.001 [-0.020,+0.018]  squad -0.006 [-0.009,-0.004]
+  lambda=0.75: +0.001 [-0.013,+0.015] | hotpotqa +0.006 [-0.013,+0.026]  squad -0.009 [-0.010,-0.009]
+  lambda=1.5: +0.029 [+0.011,+0.046]  SIGNIFICANT | hotpotqa +0.051 [+0.025,+0.079]  squad -0.015 [-0.020,-0.010]
+  lambda=2.0: -0.023 [-0.041,-0.005] | hotpotqa -0.023 [-0.047,+0.001]  squad -0.024 [-0.041,-0.007]
+
+SECONDARY: shuffled_within_dataset
+  lambda=0.0: -0.014 [-0.027,+0.000] | hotpotqa -0.012 [-0.028,+0.004]  squad -0.018 [-0.046,+0.008]
+  lambda=0.25: -0.008 [-0.014,-0.002] | hotpotqa -0.009 [-0.019,-0.001]  squad -0.006 [-0.007,-0.004]
+  lambda=0.75: -0.014 [-0.019,-0.010] | hotpotqa -0.016 [-0.024,-0.010]  squad -0.009 [-0.010,-0.009]
+  lambda=1.5: -0.006 [-0.023,+0.012] | hotpotqa +0.002 [-0.021,+0.026]  squad -0.021 [-0.032,-0.009]
+  lambda=2.0: -0.039 [-0.055,-0.024] | hotpotqa -0.041 [-0.058,-0.024]  squad -0.035 [-0.066,-0.004]
+
+DEPLOYED ROUTERS vs PER-DATASET RULE (353 unique test questions; Holm over 40 comparisons)
+--- lambda=0.0
+   proposed_mlp                 -0.011 [-0.033,+0.011]  hotpotqa:-0.011 squad:-0.012
+   gain_router_emb              -0.012 [-0.032,+0.009]  hotpotqa:-0.004 squad:-0.027
+   gain_router                  -0.015 [-0.033,+0.003]  hotpotqa:-0.007 squad:-0.031
+   gain_router_hidden           -0.022 [-0.044,+0.001]  hotpotqa:-0.023 squad:-0.020
+   proposed                     -0.030 [-0.054,-0.005]  hotpotqa:-0.046 squad:+0.001
+   ladder                       -0.039 [-0.067,-0.013]  hotpotqa:-0.057 squad:-0.006
+   heuristic_routing            -0.041 [-0.064,-0.019]  hotpotqa:-0.060 squad:-0.004
+   adaptive_rag_style           -0.063 [-0.100,-0.030]  hotpotqa:-0.090 squad:-0.011
+--- lambda=0.25
+   proposed                     +0.001 [-0.005,+0.008]  hotpotqa:+0.001 squad:+0.000
+   ladder                       -0.003 [-0.013,+0.005]  hotpotqa:-0.000 squad:-0.010
+   gain_router_hidden           -0.009 [-0.024,+0.007]  hotpotqa:-0.005 squad:-0.016
+   gain_router                  -0.011 [-0.022,-0.000]  hotpotqa:-0.015 squad:-0.003
+   gain_router_emb              -0.013 [-0.027,+0.000]  hotpotqa:-0.015 squad:-0.009
+   adaptive_rag_style           -0.015 [-0.042,+0.010]  hotpotqa:-0.017 squad:-0.011
+   proposed_mlp                 -0.022 [-0.038,-0.006]  hotpotqa:-0.023 squad:-0.018
+   heuristic_routing            -0.056 [-0.081,-0.033]  hotpotqa:-0.073 squad:-0.023
+--- lambda=0.75
+   gain_router_hidden           +0.015 [-0.002,+0.034]  hotpotqa:+0.025 squad:-0.004
+   gain_router_emb              +0.010 [-0.004,+0.024]  hotpotqa:+0.014 squad:+0.002
+   adaptive_rag_style           +0.007 [-0.020,+0.032]  hotpotqa:+0.015 squad:-0.008
+   proposed_mlp                 +0.004 [-0.012,+0.020]  hotpotqa:+0.006 squad:+0.000
+   proposed                     +0.001 [-0.006,+0.010]  hotpotqa:+0.002 squad:+0.000
+   ladder                       +0.000 [-0.021,+0.021]  hotpotqa:+0.018 squad:-0.036
+   gain_router                  -0.003 [-0.019,+0.012]  hotpotqa:-0.004 squad:+0.000
+   heuristic_routing            -0.162 [-0.197,-0.129]  hotpotqa:-0.214 squad:-0.059
+--- lambda=1.5
+   gain_router                  +0.050 [+0.023,+0.079]  SIGNIFICANT  hotpotqa:+0.080 squad:-0.008
+   adaptive_rag_style           +0.045 [+0.019,+0.073]  hotpotqa:+0.069 squad:-0.003
+   gain_router_emb              +0.043 [+0.014,+0.074]  hotpotqa:+0.066 squad:-0.003
+   proposed_mlp                 +0.041 [+0.015,+0.069]  hotpotqa:+0.064 squad:-0.003
+   proposed                     +0.033 [+0.010,+0.057]  hotpotqa:+0.054 squad:-0.009
+   gain_router_hidden           +0.031 [+0.003,+0.059]  hotpotqa:+0.062 squad:-0.031
+   ladder                       +0.027 [-0.003,+0.057]  hotpotqa:+0.056 squad:-0.030
+   heuristic_routing            -0.315 [-0.370,-0.262]  hotpotqa:-0.418 squad:-0.112
+--- lambda=2.0
+   adaptive_rag_style           -0.009 [-0.040,+0.020]  hotpotqa:-0.014 squad:+0.001
+   gain_router_emb              -0.015 [-0.043,+0.012]  hotpotqa:-0.011 squad:-0.023
+   gain_router_hidden           -0.021 [-0.052,+0.006]  hotpotqa:-0.024 squad:-0.016
+   ladder                       -0.026 [-0.055,+0.001]  hotpotqa:-0.019 squad:-0.039
+   gain_router                  -0.033 [-0.063,-0.003]  hotpotqa:-0.023 squad:-0.053
+   proposed_mlp                 -0.038 [-0.065,-0.011]  hotpotqa:-0.039 squad:-0.036
+   proposed                     -0.052 [-0.087,-0.019]  hotpotqa:-0.063 squad:-0.029
+   heuristic_routing            -0.497 [-0.573,-0.426]  hotpotqa:-0.674 squad:-0.148

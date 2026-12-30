@@ -1,0 +1,4 @@
+C-3PO (released checkpoint, transferred): 410 questions, LLM Qwen/Qwen2.5-7B-Instruct
+  hotpotqa  n=294 F1=0.648 gold_in_long_answer=0.752 cost=4.666 calls=8.72 searches=2.98 tokens=14073 latency=103.5s no_answer=2
+  squad     n=116 F1=0.664 gold_in_long_answer=0.845 cost=3.006 calls=5.28 searches=2.02 tokens=9505 latency=64.4s no_answer=0
+  all       n=410 F1=0.652 gold_in_long_answer=0.778 cost=4.197 calls=7.75 searches=2.71 tokens=12781 latency=92.5s no_answer=2

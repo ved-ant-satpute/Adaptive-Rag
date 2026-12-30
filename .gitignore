@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.npy
+cache*.jsonl
+*.zip
+.env

@@ -1,0 +1,8 @@
+numpy
+matplotlib
+pytest
+# real backends only:
+# torch
+# transformers
+# faiss-cpu
+# datasets

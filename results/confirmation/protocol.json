@@ -1,0 +1,16 @@
+{
+ "lambda": 1.5,
+ "router": "gain_router (complexity cues)",
+ "development": "original 400 HotpotQA + 200 SQuAD",
+ "new_questions": [
+  1000,
+  500
+ ],
+ "rule": "CI lower bound > 0 against global AND per-dataset fixed",
+ "cost_scales": {
+  "agent": 2.85,
+  "retrieval": 2.05,
+  "tokens": 2771.0,
+  "latency": 3.32735
+ }
+}

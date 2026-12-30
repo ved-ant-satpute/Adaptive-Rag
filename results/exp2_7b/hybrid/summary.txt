@@ -1,0 +1,405 @@
+closed_prompt=evidence_only  unique test questions=410 of 525 rows
+seeds=[0, 1, 2]  n_test/seed=[175, 175, 175]  llm=Qwen/Qwen2.5-7B-Instruct  finished in 11178s
+Pareto-optimal: fixed_direct, fixed_basic, adaptive_rag_style, ladder(l=0.0), ladder(l=0.25), ladder(l=0.75), gain_router(l=0.0), gain_router(l=0.25), gain_router(l=1.5), gain_router(l=2.0), gain_router_emb(l=0.25), gain_router_emb(l=0.75), gain_router_emb(l=1.5), gain_router_hidden(l=0.0), gain_router_hidden(l=0.25), proposed_mlp(l=0.25), proposed_mlp(l=1.5), proposed(l=0.25), proposed(l=0.75), proposed(l=1.5), proposed(l=2.0)
+
+--- lambda=0.0: oracle headroom over best fixed = +0.094 ---
+  fixed_direct           F1=0.204 cost=0.019 reward=0.204
+  fixed_basic            F1=0.619 cost=0.179 reward=0.619
+  fixed_moderate         F1=0.646 cost=0.463 reward=0.646
+  fixed_multi            F1=0.675 cost=1.070 reward=0.675
+  heuristic_routing      F1=0.639 cost=0.398 reward=0.639  vs best fixed: -0.024 [-0.050,+0.003] p=0.069
+  adaptive_rag_style     F1=0.560 cost=0.143 reward=0.560  vs best fixed: -0.102 [-0.137,-0.067] p=0.000
+  ladder                 F1=0.621 cost=0.194 reward=0.621  vs best fixed: -0.043 [-0.076,-0.011] p=0.007
+  gain_router            F1=0.683 cost=0.814 reward=0.683  vs best fixed: +0.025 [+0.003,+0.049] p=0.025
+  gain_router_emb        F1=0.673 cost=0.795 reward=0.673  vs best fixed: +0.014 [-0.008,+0.036] p=0.206
+  gain_router_hidden     F1=0.677 cost=0.764 reward=0.677  vs best fixed: +0.020 [-0.001,+0.043] p=0.061
+  proposed_mlp           F1=0.672 cost=1.251 reward=0.672  vs best fixed: +0.010 [-0.010,+0.032] p=0.333
+  proposed               F1=0.640 cost=0.434 reward=0.640  vs best fixed: -0.022 [-0.048,+0.004] p=0.100
+--- lambda=0.25: oracle headroom over best fixed = +0.123 ---
+  fixed_direct           F1=0.204 cost=0.019 reward=0.199
+  fixed_basic            F1=0.619 cost=0.179 reward=0.575
+  fixed_moderate         F1=0.646 cost=0.463 reward=0.530
+  fixed_multi            F1=0.675 cost=1.070 reward=0.408
+  heuristic_routing      F1=0.639 cost=0.398 reward=0.540  vs best fixed: -0.033 [-0.055,-0.012] p=0.003
+  adaptive_rag_style     F1=0.560 cost=0.143 reward=0.524  vs best fixed: -0.049 [-0.072,-0.026] p=0.000
+  ladder                 F1=0.621 cost=0.194 reward=0.572  vs best fixed: -0.002 [-0.004,+0.002] p=0.230
+  gain_router            F1=0.643 cost=0.274 reward=0.575  vs best fixed: +0.003 [-0.012,+0.020] p=0.759
+  gain_router_emb        F1=0.637 cost=0.270 reward=0.569  vs best fixed: -0.002 [-0.018,+0.015] p=0.811
+  gain_router_hidden     F1=0.648 cost=0.332 reward=0.565  vs best fixed: -0.008 [-0.029,+0.013] p=0.401
+  proposed_mlp           F1=0.654 cost=0.484 reward=0.533  vs best fixed: -0.041 [-0.061,-0.021] p=0.000
+  proposed               F1=0.620 cost=0.182 reward=0.575  vs best fixed: -0.001 [-0.005,+0.002] p=0.573
+--- lambda=0.75: oracle headroom over best fixed = +0.116 ---
+  fixed_direct           F1=0.204 cost=0.019 reward=0.189
+  fixed_basic            F1=0.619 cost=0.179 reward=0.485
+  fixed_moderate         F1=0.646 cost=0.463 reward=0.298
+  fixed_multi            F1=0.675 cost=1.070 reward=-0.127
+  heuristic_routing      F1=0.639 cost=0.398 reward=0.341  vs best fixed: -0.142 [-0.171,-0.114] p=0.000
+  adaptive_rag_style     F1=0.560 cost=0.143 reward=0.453  vs best fixed: -0.032 [-0.054,-0.011] p=0.004
+  ladder                 F1=0.621 cost=0.194 reward=0.475  vs best fixed: -0.010 [-0.013,-0.005] p=0.002
+  gain_router            F1=0.615 cost=0.177 reward=0.482  vs best fixed: -0.002 [-0.006,+0.001] p=0.757
+  gain_router_emb        F1=0.615 cost=0.177 reward=0.483  vs best fixed: -0.003 [-0.008,+0.001] p=0.312
+  gain_router_hidden     F1=0.615 cost=0.190 reward=0.473  vs best fixed: -0.013 [-0.019,-0.009] p=0.000
+  proposed_mlp           F1=0.615 cost=0.178 reward=0.482  vs best fixed: -0.003 [-0.008,+0.001] p=0.254
+  proposed               F1=0.619 cost=0.179 reward=0.485  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+--- lambda=1.5: oracle headroom over best fixed = +0.145 ---
+  fixed_direct           F1=0.204 cost=0.019 reward=0.174
+  fixed_basic            F1=0.619 cost=0.179 reward=0.351
+  fixed_moderate         F1=0.646 cost=0.463 reward=-0.049
+  fixed_multi            F1=0.675 cost=1.070 reward=-0.930
+  heuristic_routing      F1=0.639 cost=0.398 reward=0.042  vs best fixed: -0.304 [-0.352,-0.257] p=0.000
+  adaptive_rag_style     F1=0.560 cost=0.143 reward=0.346  vs best fixed: -0.006 [-0.027,+0.015] p=0.568
+  ladder                 F1=0.559 cost=0.156 reward=0.325  vs best fixed: -0.024 [-0.047,-0.002] p=0.026
+  gain_router            F1=0.600 cost=0.168 reward=0.349  vs best fixed: -0.003 [-0.014,+0.009] p=0.651
+  gain_router_emb        F1=0.591 cost=0.162 reward=0.349  vs best fixed: -0.002 [-0.015,+0.012] p=0.843
+  gain_router_hidden     F1=0.584 cost=0.167 reward=0.333  vs best fixed: -0.015 [-0.033,+0.003] p=0.097
+  proposed_mlp           F1=0.597 cost=0.164 reward=0.350  vs best fixed: +0.000 [-0.014,+0.014] p=0.951
+  proposed               F1=0.611 cost=0.174 reward=0.349  vs best fixed: +0.000 [-0.005,+0.005] p=0.916
+--- lambda=2.0: oracle headroom over best fixed = +0.174 ---
+  fixed_direct           F1=0.204 cost=0.019 reward=0.165
+  fixed_basic            F1=0.619 cost=0.179 reward=0.262
+  fixed_moderate         F1=0.646 cost=0.463 reward=-0.281
+  fixed_multi            F1=0.675 cost=1.070 reward=-1.465
+  heuristic_routing      F1=0.639 cost=0.398 reward=-0.156  vs best fixed: -0.413 [-0.477,-0.352] p=0.000
+  adaptive_rag_style     F1=0.560 cost=0.143 reward=0.274  vs best fixed: +0.011 [-0.009,+0.031] p=0.330
+  ladder                 F1=0.541 cost=0.151 reward=0.240  vs best fixed: -0.018 [-0.043,+0.005] p=0.126
+  gain_router            F1=0.527 cost=0.133 reward=0.262  vs best fixed: +0.004 [-0.019,+0.026] p=0.798
+  gain_router_emb        F1=0.521 cost=0.135 reward=0.251  vs best fixed: -0.008 [-0.032,+0.015] p=0.485
+  gain_router_hidden     F1=0.533 cost=0.148 reward=0.238  vs best fixed: -0.024 [-0.048,+0.001] p=0.063
+  proposed_mlp           F1=0.559 cost=0.144 reward=0.271  vs best fixed: +0.005 [-0.017,+0.027] p=0.659
+  proposed               F1=0.547 cost=0.143 reward=0.261  vs best fixed: -0.001 [-0.022,+0.020] p=0.949
+
+by hops (proposed vs fixed_multi):
+  hops=1 n=150: proposed F1=0.752 cost=0.196 | multi F1=0.739 cost=1.067
+  hops=2 n=375: proposed F1=0.566 cost=0.171 | multi F1=0.649 cost=1.071
+
+BY DATASET (mean reward at lambda=0.75; oracle = per-query best fixed tier, an upper bound):
+  hotpotqa   n=  375 best fixed 0.438 | oracle 0.577 | proposed=0.438 gain_router=0.434 gain_router_emb=0.434 adaptive_rag_style=0.397
+  squad      n=  150 best fixed 0.604 | oracle 0.663 | proposed=0.604 gain_router=0.604 gain_router_emb=0.604 adaptive_rag_style=0.593
+
+RQ4 - does the ranking of methods depend on how cost is measured? (Kendall tau of the method ranking vs the default cost model; 1 = same ranking)
+  lambda=0.25: tau vs default: calls_only=+0.67, tokens_only=+0.85, latency_only=+0.88 | best method: default=gain_router, calls_only=gain_router, tokens_only=fixed_basic, latency_only=fixed_basic
+  lambda=0.75: tau vs default: calls_only=+0.65, tokens_only=+0.92, latency_only=+0.89 | best method: default=fixed_basic, calls_only=ladder, tokens_only=fixed_basic, latency_only=fixed_basic
+  lambda=1.5: tau vs default: calls_only=+0.30, tokens_only=+0.94, latency_only=+0.91 | best method: default=fixed_basic, calls_only=gain_router_hidden, tokens_only=fixed_basic, latency_only=fixed_basic
+
+WITHIN-DATASET CHECK (router minus best fixed tier PER DATASET; feature costs charged; Holm over all comparisons)
+--- lambda=0.0: global best fixed 0.662 | per-dataset rule 0.665 | oracle 0.748
+   ridge:complexity+hidden8       +0.002 [-0.012,+0.016]
+   ridge:complexity+hidden16      -0.000 [-0.015,+0.013]
+   tuned:complexity+hidden8       -0.001 [-0.014,+0.012]
+   ridge:all+hidden16             -0.002 [-0.016,+0.012]
+   ridge:complexity               -0.003 [-0.018,+0.010]
+   ridge:complexity+emb           -0.005 [-0.019,+0.010]
+   ridge:complexity+probes        -0.005 [-0.020,+0.008]
+   tuned:complexity+hidden16      -0.005 [-0.019,+0.007]
+   knn:all+hidden16               -0.006 [-0.020,+0.009]
+   ridge:all                      -0.006 [-0.021,+0.008]
+   tuned:complexity+probes        -0.008 [-0.021,+0.006]
+   tuned:complexity               -0.008 [-0.020,+0.003]
+   knn:complexity+hidden8         -0.008 [-0.020,+0.004]
+   tuned:all+hidden16             -0.009 [-0.023,+0.004]
+   knn:complexity+hidden16        -0.010 [-0.023,+0.002]
+   tuned:all                      -0.011 [-0.022,+0.001]
+   tuned:complexity+emb           -0.012 [-0.022,-0.000]
+   knn:complexity                 -0.015 [-0.030,-0.002]
+   knn:complexity+probes          -0.019 [-0.031,-0.005]
+   knn:complexity+emb             -0.020 [-0.034,-0.007]
+   knn:all                        -0.022 [-0.037,-0.007]
+--- lambda=0.25: global best fixed 0.558 | per-dataset rule 0.558 | oracle 0.690
+   ridge:complexity               +0.001 [-0.009,+0.013]
+   tuned:complexity               -0.001 [-0.009,+0.007]
+   tuned:complexity+hidden16      -0.001 [-0.012,+0.010]
+   ridge:complexity+probes        -0.003 [-0.013,+0.009]
+   knn:complexity+emb             -0.006 [-0.016,+0.005]
+   tuned:complexity+probes        -0.007 [-0.014,+0.001]
+   tuned:complexity+emb           -0.007 [-0.015,+0.002]
+   ridge:complexity+hidden16      -0.007 [-0.022,+0.008]
+   tuned:complexity+hidden8       -0.007 [-0.016,+0.003]
+   knn:all+hidden16               -0.008 [-0.019,+0.005]
+   knn:complexity+hidden16        -0.008 [-0.022,+0.006]
+   ridge:complexity+emb           -0.008 [-0.020,+0.004]
+   knn:all                        -0.009 [-0.019,+0.000]
+   tuned:all                      -0.010 [-0.018,-0.001]
+   ridge:complexity+hidden8       -0.010 [-0.024,+0.005]
+   tuned:all+hidden16             -0.010 [-0.021,+0.001]
+   knn:complexity+hidden8         -0.011 [-0.022,-0.001]
+   knn:complexity+probes          -0.014 [-0.025,-0.003]
+   knn:complexity                 -0.014 [-0.026,-0.001]
+   ridge:all                      -0.014 [-0.026,-0.003]
+   ridge:all+hidden16             -0.015 [-0.030,-0.000]
+--- lambda=0.75: global best fixed 0.468 | per-dataset rule 0.468 | oracle 0.590
+   ridge:complexity+emb           -0.000 [-0.004,+0.003]
+   tuned:complexity               -0.000 [-0.001,+0.000]
+   ridge:complexity               -0.001 [-0.003,+0.000]
+   tuned:complexity+emb           -0.001 [-0.003,+0.000]
+   knn:complexity                 -0.003 [-0.008,+0.003]
+   knn:complexity+emb             -0.004 [-0.009,-0.000]
+   tuned:complexity+hidden8       -0.011 [-0.012,-0.011]
+   knn:complexity+hidden16        -0.013 [-0.019,-0.006]
+   tuned:complexity+hidden16      -0.014 [-0.016,-0.012]
+   ridge:complexity+hidden8       -0.014 [-0.020,-0.009]
+   knn:complexity+hidden8         -0.014 [-0.020,-0.009]
+   ridge:complexity+probes        -0.015 [-0.015,-0.015]
+   tuned:complexity+probes        -0.015 [-0.015,-0.015]
+   tuned:all                      -0.015 [-0.016,-0.015]
+   ridge:complexity+hidden16      -0.017 [-0.023,-0.011]
+   ridge:all                      -0.017 [-0.022,-0.014]
+   knn:all                        -0.018 [-0.020,-0.016]
+   knn:complexity+probes          -0.019 [-0.024,-0.016]
+   tuned:all+hidden16             -0.027 [-0.028,-0.027]
+   knn:all+hidden16               -0.030 [-0.035,-0.026]
+   ridge:all+hidden16             -0.032 [-0.037,-0.028]
+--- lambda=1.5: global best fixed 0.333 | per-dataset rule 0.333 | oracle 0.485
+   tuned:complexity               +0.003 [-0.003,+0.010]
+   knn:complexity+emb             +0.001 [-0.012,+0.012]
+   knn:complexity                 -0.000 [-0.011,+0.010]
+   tuned:complexity+emb           -0.000 [-0.009,+0.008]
+   ridge:complexity               -0.002 [-0.009,+0.004]
+   ridge:complexity+emb           -0.003 [-0.013,+0.007]
+   ridge:complexity+hidden8       -0.016 [-0.028,-0.004]
+   knn:complexity+hidden16        -0.019 [-0.029,-0.009]
+   tuned:complexity+hidden8       -0.019 [-0.029,-0.010]
+   tuned:complexity+hidden16      -0.022 [-0.031,-0.014]
+   knn:complexity+hidden8         -0.023 [-0.034,-0.012]
+   ridge:complexity+hidden16      -0.023 [-0.038,-0.010]
+   tuned:complexity+probes        -0.030 [-0.031,-0.029]
+   ridge:complexity+probes        -0.030 [-0.031,-0.029]
+   tuned:all                      -0.030 [-0.033,-0.029]
+   ridge:all                      -0.030 [-0.035,-0.026]
+   knn:all                        -0.032 [-0.037,-0.028]
+   knn:complexity+probes          -0.035 [-0.042,-0.029]
+   tuned:all+hidden16             -0.054 [-0.056,-0.052]
+   knn:all+hidden16               -0.054 [-0.060,-0.049]
+   ridge:all+hidden16             -0.061 [-0.068,-0.054]
+--- lambda=2.0: global best fixed 0.243 | per-dataset rule 0.233 | oracle 0.426
+   tuned:complexity               +0.023 [+0.008,+0.039]
+   ridge:complexity               +0.020 [+0.004,+0.035]
+   tuned:complexity+emb           +0.017 [+0.002,+0.032]
+   knn:complexity                 +0.017 [-0.001,+0.034]
+   knn:complexity+emb             +0.016 [-0.001,+0.032]
+   ridge:complexity+emb           +0.015 [-0.001,+0.030]
+   ridge:complexity+hidden8       +0.000 [-0.017,+0.017]
+   tuned:complexity+hidden8       -0.000 [-0.016,+0.013]
+   ridge:complexity+hidden16      -0.004 [-0.021,+0.015]
+   knn:complexity+hidden8         -0.010 [-0.025,+0.006]
+   tuned:complexity+hidden16      -0.011 [-0.024,+0.004]
+   knn:complexity+hidden16        -0.016 [-0.031,-0.001]
+   tuned:complexity+probes        -0.030 [-0.037,-0.024]
+   tuned:all                      -0.031 [-0.038,-0.024]
+   ridge:complexity+probes        -0.031 [-0.038,-0.024]
+   knn:all                        -0.031 [-0.041,-0.022]
+   ridge:all                      -0.032 [-0.039,-0.025]
+   knn:complexity+probes          -0.033 [-0.042,-0.024]
+   tuned:all+hidden16             -0.061 [-0.068,-0.055]
+   knn:all+hidden16               -0.062 [-0.071,-0.053]
+   ridge:all+hidden16             -0.071 [-0.081,-0.061]
+SUMMARY: 0 comparisons beat the per-dataset rule after Holm.
+
+PRIMARY ROUTER, by dataset (by-dataset intervals are pointwise, not multiplicity-adjusted)
+  lambda=0.0: -0.001 [-0.014,+0.012] | hotpotqa -0.001 [-0.018,+0.017]  squad -0.001 [-0.022,+0.020]
+  lambda=0.25: -0.007 [-0.016,+0.003] | hotpotqa -0.008 [-0.020,+0.007]  squad -0.007 [-0.012,-0.005]
+  lambda=0.75: -0.011 [-0.012,-0.011] | hotpotqa -0.011 [-0.012,-0.010]  squad -0.012 [-0.012,-0.011]
+  lambda=1.5: -0.019 [-0.029,-0.010] | hotpotqa -0.018 [-0.032,-0.005]  squad -0.022 [-0.026,-0.017]
+  lambda=2.0: -0.000 [-0.016,+0.013] | hotpotqa +0.012 [-0.009,+0.033]  squad -0.030 [-0.041,-0.018]
+
+SECONDARY: label_aware
+  lambda=0.0: +0.001 [-0.011,+0.014] | hotpotqa +0.004 [-0.010,+0.018]  squad -0.004 [-0.029,+0.017]
+  lambda=0.25: -0.006 [-0.015,+0.005] | hotpotqa -0.006 [-0.019,+0.007]  squad -0.004 [-0.005,-0.004]
+  lambda=0.75: -0.014 [-0.017,-0.011] | hotpotqa -0.015 [-0.019,-0.011]  squad -0.012 [-0.012,-0.011]
+  lambda=1.5: -0.021 [-0.033,-0.010] | hotpotqa -0.020 [-0.036,-0.003]  squad -0.023 [-0.023,-0.023]
+  lambda=2.0: +0.001 [-0.016,+0.017] | hotpotqa +0.014 [-0.009,+0.037]  squad -0.031 [-0.031,-0.031]
+
+SECONDARY: shuffled_within_dataset
+  lambda=0.0: -0.009 [-0.021,+0.003] | hotpotqa -0.010 [-0.024,+0.004]  squad -0.006 [-0.029,+0.015]
+  lambda=0.25: -0.005 [-0.011,+0.002] | hotpotqa -0.004 [-0.014,+0.006]  squad -0.006 [-0.008,-0.005]
+  lambda=0.75: -0.013 [-0.014,-0.012] | hotpotqa -0.013 [-0.015,-0.012]  squad -0.012 [-0.012,-0.011]
+  lambda=1.5: -0.028 [-0.033,-0.023] | hotpotqa -0.030 [-0.038,-0.023]  squad -0.023 [-0.023,-0.023]
+  lambda=2.0: -0.031 [-0.043,-0.019] | hotpotqa -0.031 [-0.048,-0.013]  squad -0.032 [-0.036,-0.029]
+
+DEPLOYED ROUTERS vs PER-DATASET RULE (410 unique test questions; Holm over 40 comparisons)
+--- lambda=0.0
+   gain_router                  +0.023 [-0.000,+0.047]  hotpotqa:+0.029 squad:+0.008
+   gain_router_hidden           +0.017 [-0.004,+0.041]  hotpotqa:+0.018 squad:+0.014
+   gain_router_emb              +0.011 [-0.010,+0.033]  hotpotqa:+0.013 squad:+0.008
+   proposed_mlp                 +0.008 [-0.014,+0.030]  hotpotqa:+0.012 squad:-0.002
+   proposed                     -0.025 [-0.050,+0.001]  hotpotqa:-0.033 squad:-0.004
+   heuristic_routing            -0.027 [-0.053,-0.000]  hotpotqa:-0.039 squad:+0.004
+   ladder                       -0.045 [-0.078,-0.013]  hotpotqa:-0.065 squad:+0.005
+   adaptive_rag_style           -0.105 [-0.140,-0.069]  hotpotqa:-0.144 squad:-0.007
+--- lambda=0.25
+   gain_router                  +0.014 [-0.003,+0.031]  hotpotqa:+0.021 squad:-0.005
+   proposed                     +0.010 [-0.012,+0.030]  hotpotqa:+0.013 squad:+0.000
+   gain_router_emb              +0.009 [-0.010,+0.029]  hotpotqa:+0.015 squad:-0.006
+   ladder                       +0.009 [-0.013,+0.029]  hotpotqa:+0.014 squad:-0.004
+   gain_router_hidden           +0.002 [-0.019,+0.022]  hotpotqa:+0.006 squad:-0.006
+   heuristic_routing            -0.023 [-0.044,-0.001]  hotpotqa:-0.024 squad:-0.019
+   proposed_mlp                 -0.030 [-0.054,-0.006]  hotpotqa:-0.017 squad:-0.063
+   adaptive_rag_style           -0.038 [-0.068,-0.008]  hotpotqa:-0.049 squad:-0.011
+--- lambda=0.75
+   proposed                     +0.000 [+0.000,+0.000]  hotpotqa:+0.000 squad:+0.000
+   gain_router                  -0.002 [-0.006,+0.001]  hotpotqa:-0.002 squad:+0.000
+   gain_router_emb              -0.003 [-0.008,+0.001]  hotpotqa:-0.003 squad:+0.000
+   proposed_mlp                 -0.003 [-0.008,+0.001]  hotpotqa:-0.004 squad:+0.000
+   ladder                       -0.010 [-0.013,-0.005]  hotpotqa:-0.009 squad:-0.013
+   gain_router_hidden           -0.013 [-0.019,-0.009]  hotpotqa:-0.014 squad:-0.011
+   adaptive_rag_style           -0.032 [-0.054,-0.011]  hotpotqa:-0.041 squad:-0.010
+   heuristic_routing            -0.142 [-0.171,-0.114]  hotpotqa:-0.175 squad:-0.057
+--- lambda=1.5
+   proposed_mlp                 +0.000 [-0.014,+0.014]  hotpotqa:+0.000 squad:-0.000
+   proposed                     +0.000 [-0.005,+0.005]  hotpotqa:+0.000 squad:+0.000
+   gain_router_emb              -0.002 [-0.015,+0.012]  hotpotqa:-0.001 squad:-0.002
+   gain_router                  -0.003 [-0.014,+0.009]  hotpotqa:-0.001 squad:-0.008
+   adaptive_rag_style           -0.006 [-0.027,+0.015]  hotpotqa:-0.005 squad:-0.008
+   gain_router_hidden           -0.015 [-0.033,+0.003]  hotpotqa:-0.015 squad:-0.017
+   ladder                       -0.024 [-0.047,-0.002]  hotpotqa:-0.004 squad:-0.075
+   heuristic_routing            -0.304 [-0.352,-0.257]  hotpotqa:-0.379 squad:-0.114
+--- lambda=2.0
+   adaptive_rag_style           +0.012 [-0.013,+0.036]  hotpotqa:+0.019 squad:-0.007
+   proposed_mlp                 +0.007 [-0.022,+0.036]  hotpotqa:+0.013 squad:-0.009
+   gain_router                  +0.005 [-0.022,+0.031]  hotpotqa:+0.023 squad:-0.043
+   proposed                     +0.000 [-0.022,+0.022]  hotpotqa:+0.006 squad:-0.013
+   gain_router_emb              -0.007 [-0.032,+0.019]  hotpotqa:+0.007 squad:-0.044
+   ladder                       -0.017 [-0.042,+0.008]  hotpotqa:+0.006 squad:-0.075
+   gain_router_hidden           -0.022 [-0.047,+0.004]  hotpotqa:-0.021 squad:-0.026
+   heuristic_routing            -0.411 [-0.475,-0.351]  hotpotqa:-0.514 squad:-0.152
+
+PREDICTABILITY CEILING (cross-validated, all questions of this setting):
+queries=700  tier mean F1 (D/B/M/X)=[0.21, 0.603, 0.64, 0.662]  mean cost=[0.02, 0.18, 0.463, 1.049]  conf coverage=100%
+--- lambda=0.0: best fixed 0.662 | oracle 0.748 | headroom +0.085 | NULL (shuffled features): best 'captured' by chance = -3.4% ---
+   ridge:complexity+hidden8       reward 0.667  vs best fixed +0.005 [-0.009,+0.020]  captured   5.9% of headroom
+   ridge:complexity+hidden16      reward 0.665  vs best fixed +0.003 [-0.012,+0.017]  captured   3.1% of headroom
+   tuned:complexity+hidden8       reward 0.664  vs best fixed +0.002 [-0.012,+0.016]  captured   2.6% of headroom
+   ridge:all+hidden16             reward 0.663  vs best fixed +0.001 [-0.015,+0.016]  captured   1.1% of headroom
+   ridge:complexity               reward 0.662  vs best fixed -0.000 [-0.015,+0.013]  captured  -0.4% of headroom
+   ridge:complexity+emb           reward 0.660  vs best fixed -0.002 [-0.016,+0.013]  captured  -2.6% of headroom
+   ridge:complexity+probes        reward 0.660  vs best fixed -0.002 [-0.016,+0.011]  captured  -2.9% of headroom
+   tuned:complexity+hidden16      reward 0.660  vs best fixed -0.003 [-0.016,+0.009]  captured  -3.0% of headroom
+   knn:all+hidden16               reward 0.659  vs best fixed -0.003 [-0.018,+0.012]  captured  -3.9% of headroom
+   ridge:all                      reward 0.659  vs best fixed -0.004 [-0.019,+0.011]  captured  -4.2% of headroom
+   tuned:complexity+probes        reward 0.657  vs best fixed -0.005 [-0.017,+0.007]  captured  -5.5% of headroom
+   tuned:complexity               reward 0.657  vs best fixed -0.005 [-0.016,+0.006]  captured  -5.9% of headroom
+   knn:complexity+hidden8         reward 0.657  vs best fixed -0.005 [-0.019,+0.009]  captured  -6.2% of headroom
+   tuned:all+hidden16             reward 0.656  vs best fixed -0.006 [-0.019,+0.005]  captured  -7.0% of headroom
+   knn:complexity+hidden16        reward 0.655  vs best fixed -0.007 [-0.021,+0.006]  captured  -8.8% of headroom
+   tuned:all                      reward 0.654  vs best fixed -0.008 [-0.019,+0.004]  captured  -9.2% of headroom
+   tuned:complexity+emb           reward 0.654  vs best fixed -0.009 [-0.021,+0.002]  captured -10.1% of headroom
+   knn:complexity                 reward 0.650  vs best fixed -0.012 [-0.026,+0.001]  captured -13.8% of headroom
+   knn:complexity+probes          reward 0.647  vs best fixed -0.016 [-0.029,-0.001]  captured -18.3% of headroom
+   knn:complexity+emb             reward 0.645  vs best fixed -0.017 [-0.031,-0.003]  captured -20.3% of headroom
+   knn:all                        reward 0.643  vs best fixed -0.019 [-0.033,-0.004]  captured -22.7% of headroom
+--- lambda=0.25: best fixed 0.558 | oracle 0.690 | headroom +0.132 | NULL (shuffled features): best 'captured' by chance = -4.1% ---
+   ridge:complexity               reward 0.559  vs best fixed +0.001 [-0.009,+0.013]  captured   1.1% of headroom
+   tuned:complexity               reward 0.557  vs best fixed -0.001 [-0.009,+0.007]  captured  -0.7% of headroom
+   tuned:complexity+hidden16      reward 0.557  vs best fixed -0.001 [-0.012,+0.010]  captured  -0.8% of headroom
+   ridge:complexity+probes        reward 0.555  vs best fixed -0.003 [-0.013,+0.009]  captured  -1.9% of headroom
+   knn:complexity+emb             reward 0.552  vs best fixed -0.006 [-0.016,+0.005]  captured  -4.6% of headroom
+   tuned:complexity+probes        reward 0.551  vs best fixed -0.007 [-0.014,+0.001]  captured  -5.2% of headroom
+   tuned:complexity+emb           reward 0.551  vs best fixed -0.007 [-0.015,+0.002]  captured  -5.2% of headroom
+   ridge:complexity+hidden16      reward 0.550  vs best fixed -0.007 [-0.022,+0.008]  captured  -5.5% of headroom
+   tuned:complexity+hidden8       reward 0.550  vs best fixed -0.007 [-0.016,+0.003]  captured  -5.6% of headroom
+   knn:all+hidden16               reward 0.550  vs best fixed -0.008 [-0.019,+0.005]  captured  -6.0% of headroom
+   knn:complexity+hidden16        reward 0.549  vs best fixed -0.008 [-0.022,+0.006]  captured  -6.2% of headroom
+   ridge:complexity+emb           reward 0.549  vs best fixed -0.008 [-0.020,+0.004]  captured  -6.3% of headroom
+   knn:all                        reward 0.548  vs best fixed -0.009 [-0.019,+0.000]  captured  -7.1% of headroom
+   tuned:all                      reward 0.548  vs best fixed -0.010 [-0.018,-0.001]  captured  -7.6% of headroom
+   ridge:complexity+hidden8       reward 0.547  vs best fixed -0.010 [-0.024,+0.005]  captured  -7.7% of headroom
+   tuned:all+hidden16             reward 0.547  vs best fixed -0.010 [-0.021,+0.001]  captured  -7.7% of headroom
+   knn:complexity+hidden8         reward 0.546  vs best fixed -0.011 [-0.022,-0.001]  captured  -8.5% of headroom
+   knn:complexity+probes          reward 0.544  vs best fixed -0.014 [-0.025,-0.003]  captured -10.5% of headroom
+   knn:complexity                 reward 0.543  vs best fixed -0.014 [-0.026,-0.001]  captured -10.8% of headroom
+   ridge:all                      reward 0.543  vs best fixed -0.014 [-0.026,-0.003]  captured -10.9% of headroom
+   ridge:all+hidden16             reward 0.542  vs best fixed -0.015 [-0.030,-0.000]  captured -11.6% of headroom
+--- lambda=0.75: best fixed 0.468 | oracle 0.590 | headroom +0.122 | NULL (shuffled features): best 'captured' by chance = 0.0% ---
+   ridge:complexity+emb           reward 0.467  vs best fixed -0.000 [-0.004,+0.003]  captured  -0.3% of headroom
+   tuned:complexity               reward 0.467  vs best fixed -0.000 [-0.001,+0.000]  captured  -0.3% of headroom
+   ridge:complexity               reward 0.467  vs best fixed -0.001 [-0.003,+0.000]  captured  -0.6% of headroom
+   tuned:complexity+emb           reward 0.467  vs best fixed -0.001 [-0.003,+0.000]  captured  -0.9% of headroom
+   knn:complexity                 reward 0.465  vs best fixed -0.003 [-0.008,+0.003]  captured  -2.1% of headroom
+   knn:complexity+emb             reward 0.463  vs best fixed -0.004 [-0.009,-0.000]  captured  -3.5% of headroom
+   tuned:complexity+hidden8       reward 0.456  vs best fixed -0.011 [-0.012,-0.011]  captured  -9.3% of headroom
+   knn:complexity+hidden16        reward 0.455  vs best fixed -0.013 [-0.019,-0.006]  captured -10.2% of headroom
+   tuned:complexity+hidden16      reward 0.454  vs best fixed -0.014 [-0.016,-0.012]  captured -11.3% of headroom
+   ridge:complexity+hidden8       reward 0.453  vs best fixed -0.014 [-0.020,-0.009]  captured -11.7% of headroom
+   knn:complexity+hidden8         reward 0.453  vs best fixed -0.014 [-0.020,-0.009]  captured -11.8% of headroom
+   ridge:complexity+probes        reward 0.453  vs best fixed -0.015 [-0.015,-0.015]  captured -12.0% of headroom
+   tuned:complexity+probes        reward 0.453  vs best fixed -0.015 [-0.015,-0.015]  captured -12.0% of headroom
+   tuned:all                      reward 0.452  vs best fixed -0.015 [-0.016,-0.015]  captured -12.4% of headroom
+   ridge:complexity+hidden16      reward 0.451  vs best fixed -0.017 [-0.023,-0.011]  captured -13.7% of headroom
+   ridge:all                      reward 0.450  vs best fixed -0.017 [-0.022,-0.014]  captured -14.2% of headroom
+   knn:all                        reward 0.450  vs best fixed -0.018 [-0.020,-0.016]  captured -14.5% of headroom
+   knn:complexity+probes          reward 0.448  vs best fixed -0.019 [-0.024,-0.016]  captured -15.7% of headroom
+   tuned:all+hidden16             reward 0.440  vs best fixed -0.027 [-0.028,-0.027]  captured -22.4% of headroom
+   knn:all+hidden16               reward 0.438  vs best fixed -0.030 [-0.035,-0.026]  captured -24.3% of headroom
+   ridge:all+hidden16             reward 0.436  vs best fixed -0.032 [-0.037,-0.028]  captured -26.2% of headroom
+--- lambda=1.5: best fixed 0.333 | oracle 0.485 | headroom +0.152 | NULL (shuffled features): best 'captured' by chance = 0.0% ---
+   tuned:complexity               reward 0.336  vs best fixed +0.003 [-0.003,+0.010]  captured   2.1% of headroom
+   knn:complexity+emb             reward 0.333  vs best fixed +0.001 [-0.012,+0.012]  captured   0.4% of headroom
+   knn:complexity                 reward 0.333  vs best fixed -0.000 [-0.011,+0.010]  captured  -0.1% of headroom
+   tuned:complexity+emb           reward 0.332  vs best fixed -0.000 [-0.009,+0.008]  captured  -0.3% of headroom
+   ridge:complexity               reward 0.330  vs best fixed -0.002 [-0.009,+0.004]  captured  -1.5% of headroom
+   ridge:complexity+emb           reward 0.330  vs best fixed -0.003 [-0.013,+0.007]  captured  -1.9% of headroom
+   ridge:complexity+hidden8       reward 0.316  vs best fixed -0.016 [-0.028,-0.004]  captured -10.6% of headroom
+   knn:complexity+hidden16        reward 0.314  vs best fixed -0.019 [-0.029,-0.009]  captured -12.4% of headroom
+   tuned:complexity+hidden8       reward 0.313  vs best fixed -0.019 [-0.029,-0.010]  captured -12.7% of headroom
+   tuned:complexity+hidden16      reward 0.311  vs best fixed -0.022 [-0.031,-0.014]  captured -14.5% of headroom
+   knn:complexity+hidden8         reward 0.310  vs best fixed -0.023 [-0.034,-0.012]  captured -15.0% of headroom
+   ridge:complexity+hidden16      reward 0.309  vs best fixed -0.023 [-0.038,-0.010]  captured -15.3% of headroom
+   tuned:complexity+probes        reward 0.303  vs best fixed -0.030 [-0.031,-0.029]  captured -19.6% of headroom
+   ridge:complexity+probes        reward 0.303  vs best fixed -0.030 [-0.031,-0.029]  captured -19.6% of headroom
+   tuned:all                      reward 0.302  vs best fixed -0.030 [-0.033,-0.029]  captured -20.0% of headroom
+   ridge:all                      reward 0.302  vs best fixed -0.030 [-0.035,-0.026]  captured -20.0% of headroom
+   knn:all                        reward 0.301  vs best fixed -0.032 [-0.037,-0.028]  captured -21.1% of headroom
+   knn:complexity+probes          reward 0.298  vs best fixed -0.035 [-0.042,-0.029]  captured -22.8% of headroom
+   tuned:all+hidden16             reward 0.279  vs best fixed -0.054 [-0.056,-0.052]  captured -35.3% of headroom
+   knn:all+hidden16               reward 0.279  vs best fixed -0.054 [-0.060,-0.049]  captured -35.5% of headroom
+   ridge:all+hidden16             reward 0.272  vs best fixed -0.061 [-0.068,-0.054]  captured -40.0% of headroom
+--- lambda=2.0: best fixed 0.243 | oracle 0.426 | headroom +0.183 | NULL (shuffled features): best 'captured' by chance = -1.8% ---
+   tuned:complexity               reward 0.256  vs best fixed +0.014 [-0.001,+0.031]  captured   7.5% of headroom
+   ridge:complexity               reward 0.254  vs best fixed +0.011 [-0.005,+0.026]  captured   6.1% of headroom
+   tuned:complexity+emb           reward 0.251  vs best fixed +0.008 [-0.008,+0.022]  captured   4.4% of headroom
+   knn:complexity                 reward 0.250  vs best fixed +0.007 [-0.010,+0.025]  captured   4.1% of headroom
+   knn:complexity+emb             reward 0.249  vs best fixed +0.007 [-0.011,+0.024]  captured   3.7% of headroom
+   ridge:complexity+emb           reward 0.248  vs best fixed +0.005 [-0.012,+0.021]  captured   2.9% of headroom
+   ridge:complexity+hidden8       reward 0.234  vs best fixed -0.009 [-0.026,+0.008]  captured  -4.9% of headroom
+   tuned:complexity+hidden8       reward 0.233  vs best fixed -0.010 [-0.026,+0.005]  captured  -5.2% of headroom
+   ridge:complexity+hidden16      reward 0.230  vs best fixed -0.013 [-0.032,+0.006]  captured  -7.1% of headroom
+   knn:complexity+hidden8         reward 0.224  vs best fixed -0.019 [-0.035,-0.003]  captured -10.3% of headroom
+   tuned:complexity+hidden16      reward 0.223  vs best fixed -0.020 [-0.036,-0.005]  captured -10.9% of headroom
+   knn:complexity+hidden16        reward 0.218  vs best fixed -0.025 [-0.041,-0.009]  captured -13.6% of headroom
+   tuned:complexity+probes        reward 0.203  vs best fixed -0.040 [-0.041,-0.039]  captured -21.6% of headroom
+   tuned:all                      reward 0.203  vs best fixed -0.040 [-0.044,-0.037]  captured -21.8% of headroom
+   ridge:complexity+probes        reward 0.203  vs best fixed -0.040 [-0.043,-0.038]  captured -21.9% of headroom
+   knn:all                        reward 0.202  vs best fixed -0.040 [-0.048,-0.033]  captured -22.1% of headroom
+   ridge:all                      reward 0.201  vs best fixed -0.041 [-0.047,-0.037]  captured -22.5% of headroom
+   knn:complexity+probes          reward 0.200  vs best fixed -0.043 [-0.051,-0.035]  captured -23.2% of headroom
+   tuned:all+hidden16             reward 0.172  vs best fixed -0.071 [-0.074,-0.067]  captured -38.5% of headroom
+   knn:all+hidden16               reward 0.172  vs best fixed -0.071 [-0.079,-0.064]  captured -38.8% of headroom
+   ridge:all+hidden16             reward 0.163  vs best fixed -0.080 [-0.090,-0.071]  captured -43.6% of headroom
+
+* = CI above 0 (out-of-fold, best fixed tier re-chosen inside every fold). 'captured' = share of the oracle-minus-best-fixed gap.
+
+SIMPLE THRESHOLD RULES (cross-validated; signals charged; Holm per comparator)
+--- lambda=0.0
+   draft_conf       vs global: -0.060 [-0.087,-0.033] | vs dataset: -0.064 [-0.089,-0.040]
+   basic_to_mod     vs global: -0.023 [-0.050,+0.004] | vs dataset: -0.027 [-0.053,-0.001]
+   basic_to_multi   vs global: -0.003 [-0.007,+0.000] | vs dataset: -0.007 [-0.017,+0.003]
+   retrieval_gap    vs global: -0.023 [-0.050,+0.004] | vs dataset: -0.027 [-0.053,-0.001]
+--- lambda=0.25
+   draft_conf       vs global: -0.006 [-0.007,-0.005] | vs dataset: +0.004 [-0.001,+0.009]
+   basic_to_mod     vs global: -0.006 [-0.012,-0.001] | vs dataset: +0.004 [-0.003,+0.011]
+   basic_to_multi   vs global: -0.002 [-0.006,+0.002] | vs dataset: +0.008 [+0.002,+0.014]
+   retrieval_gap    vs global: +0.000 [+0.000,+0.000] | vs dataset: +0.010 [+0.005,+0.014] SIGNIFICANT
+--- lambda=0.75
+   draft_conf       vs global: -0.014 [-0.020,-0.008] | vs dataset: -0.014 [-0.020,-0.008]
+   basic_to_mod     vs global: +0.001 [+0.000,+0.003] | vs dataset: +0.001 [+0.000,+0.003]
+   basic_to_multi   vs global: -0.000 [-0.000,+0.000] | vs dataset: -0.000 [-0.000,+0.000]
+   retrieval_gap    vs global: +0.000 [+0.000,+0.000] | vs dataset: +0.000 [+0.000,+0.000]
+--- lambda=1.5
+   draft_conf       vs global: -0.014 [-0.026,-0.002] | vs dataset: -0.014 [-0.026,-0.002]
+   basic_to_mod     vs global: +0.001 [+0.000,+0.002] | vs dataset: +0.001 [+0.000,+0.002]
+   basic_to_multi   vs global: -0.002 [-0.005,+0.000] | vs dataset: -0.002 [-0.005,+0.000]
+   retrieval_gap    vs global: +0.000 [+0.000,+0.000] | vs dataset: +0.000 [+0.000,+0.000]
+--- lambda=2.0
+   draft_conf       vs global: -0.004 [-0.021,+0.014] | vs dataset: +0.001 [-0.016,+0.018]
+   basic_to_mod     vs global: +0.000 [+0.000,+0.001] | vs dataset: +0.005 [+0.000,+0.009]
+   basic_to_multi   vs global: -0.003 [-0.008,+0.000] | vs dataset: +0.002 [-0.005,+0.008]
+   retrieval_gap    vs global: +0.000 [+0.000,+0.000] | vs dataset: +0.005 [+0.000,+0.009]

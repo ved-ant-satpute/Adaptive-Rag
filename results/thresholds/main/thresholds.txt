@@ -1,0 +1,26 @@
+SIMPLE THRESHOLD RULES (cross-validated; signals charged; Holm per comparator)
+--- lambda=0.0
+   draft_conf       vs global: -0.028 [-0.039,-0.017] | vs dataset: -0.029 [-0.042,-0.016]
+   basic_to_mod     vs global: -0.001 [-0.003,+0.000] | vs dataset: -0.003 [-0.011,+0.005]
+   basic_to_multi   vs global: -0.014 [-0.026,-0.001] | vs dataset: -0.015 [-0.027,-0.003]
+   retrieval_gap    vs global: -0.001 [-0.002,+0.000] | vs dataset: -0.002 [-0.010,+0.005]
+--- lambda=0.25
+   draft_conf       vs global: -0.001 [-0.008,+0.005] | vs dataset: -0.001 [-0.008,+0.005]
+   basic_to_mod     vs global: -0.001 [-0.001,-0.000] | vs dataset: -0.001 [-0.001,-0.000]
+   basic_to_multi   vs global: -0.000 [-0.000,+0.000] | vs dataset: -0.000 [-0.000,+0.000]
+   retrieval_gap    vs global: -0.000 [-0.000,+0.000] | vs dataset: -0.000 [-0.000,+0.000]
+--- lambda=0.75
+   draft_conf       vs global: +0.007 [-0.002,+0.016] | vs dataset: -0.012 [-0.022,-0.002]
+   basic_to_mod     vs global: -0.000 [-0.001,+0.000] | vs dataset: -0.019 [-0.029,-0.009]
+   basic_to_multi   vs global: -0.000 [-0.001,+0.000] | vs dataset: -0.019 [-0.029,-0.010]
+   retrieval_gap    vs global: -0.000 [-0.000,+0.000] | vs dataset: -0.019 [-0.029,-0.009]
+--- lambda=1.5
+   draft_conf       vs global: +0.002 [-0.002,+0.006] | vs dataset: -0.019 [-0.028,-0.010]
+   basic_to_mod     vs global: -0.054 [-0.072,-0.035] | vs dataset: -0.075 [-0.091,-0.058]
+   basic_to_multi   vs global: -0.055 [-0.072,-0.035] | vs dataset: -0.076 [-0.092,-0.059]
+   retrieval_gap    vs global: -0.054 [-0.072,-0.035] | vs dataset: -0.075 [-0.091,-0.058]
+--- lambda=2.0
+   draft_conf       vs global: -0.002 [-0.003,-0.001] | vs dataset: -0.007 [-0.015,+0.001]
+   basic_to_mod     vs global: -0.143 [-0.161,-0.124] | vs dataset: -0.148 [-0.164,-0.131]
+   basic_to_multi   vs global: -0.143 [-0.162,-0.124] | vs dataset: -0.148 [-0.165,-0.132]
+   retrieval_gap    vs global: -0.143 [-0.160,-0.123] | vs dataset: -0.148 [-0.164,-0.130]

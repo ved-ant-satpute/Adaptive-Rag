@@ -1,0 +1,221 @@
+seeds=[0, 1, 2]  n_test/seed=[150, 150, 150]  llm=Qwen/Qwen2.5-3B-Instruct  finished in 3106s
+Pareto-optimal: fixed_direct, fixed_moderate, adaptive_rag_style, ladder(l=1.5), ladder(l=2.0), gain_router(l=1.5), gain_router_emb(l=0.0), gain_router_emb(l=0.75), gain_router_emb(l=1.5), gain_router_emb(l=2.0), gain_router_hidden(l=0.75), gain_router_hidden(l=2.0), proposed_mlp(l=0.25), proposed(l=1.5), proposed(l=2.0), abl_no_complexity(l=2.0), abl_no_stop_loop(l=0.75), abl_no_stop_loop(l=1.5), abl_no_stop_loop(l=2.0), abl_no_filter(l=1.5), abl_hard_labels(l=1.5), abl_hard_labels(l=2.0)
+
+--- lambda=0.0: oracle headroom over best fixed = +0.138 ---
+  fixed_direct           F1=0.216 cost=0.019 reward=0.216
+  fixed_basic            F1=0.549 cost=0.192 reward=0.549
+  fixed_moderate         F1=0.554 cost=0.487 reward=0.554
+  fixed_multi            F1=0.545 cost=0.972 reward=0.545
+  heuristic_routing      F1=0.534 cost=0.389 reward=0.534  vs best fixed: -0.016 [-0.039,+0.005] p=0.149
+  adaptive_rag_style     F1=0.496 cost=0.149 reward=0.496  vs best fixed: -0.054 [-0.082,-0.028] p=0.000
+  ladder                 F1=0.549 cost=0.211 reward=0.549  vs best fixed: -0.001 [-0.018,+0.016] p=0.892
+  gain_router            F1=0.557 cost=0.642 reward=0.557  vs best fixed: +0.007 [-0.023,+0.034] p=0.613
+  gain_router_emb        F1=0.573 cost=0.636 reward=0.573  vs best fixed: +0.023 [-0.004,+0.050] p=0.095
+  gain_router_hidden     F1=0.555 cost=0.648 reward=0.555  vs best fixed: +0.005 [-0.024,+0.032] p=0.753
+  proposed_mlp           F1=0.553 cost=1.081 reward=0.553  vs best fixed: +0.003 [-0.029,+0.033] p=0.840
+  proposed               F1=0.548 cost=0.246 reward=0.548  vs best fixed: -0.002 [-0.021,+0.017] p=0.824
+  abl_no_complexity      F1=0.549 cost=0.192 reward=0.549  vs best fixed: -0.001 [-0.018,+0.016] p=0.892
+  abl_no_stop_loop       F1=0.536 cost=0.308 reward=0.536  vs best fixed: -0.014 [-0.035,+0.008] p=0.224
+  abl_no_filter          F1=0.545 cost=0.221 reward=0.545  vs best fixed: -0.005 [-0.025,+0.015] p=0.618
+  abl_no_warm_start      F1=0.549 cost=0.192 reward=0.549  vs best fixed: -0.001 [-0.018,+0.016] p=0.892
+  abl_hard_labels        F1=0.549 cost=0.192 reward=0.549  vs best fixed: -0.001 [-0.018,+0.016] p=0.892
+--- lambda=0.25: oracle headroom over best fixed = +0.132 ---
+  fixed_direct           F1=0.216 cost=0.019 reward=0.211
+  fixed_basic            F1=0.549 cost=0.192 reward=0.501
+  fixed_moderate         F1=0.554 cost=0.487 reward=0.432
+  fixed_multi            F1=0.545 cost=0.972 reward=0.302
+  heuristic_routing      F1=0.534 cost=0.389 reward=0.437  vs best fixed: -0.064 [-0.090,-0.041] p=0.000
+  adaptive_rag_style     F1=0.496 cost=0.149 reward=0.458  vs best fixed: -0.042 [-0.065,-0.021] p=0.000
+  ladder                 F1=0.549 cost=0.211 reward=0.496  vs best fixed: -0.005 [-0.005,-0.005] p=0.000
+  gain_router            F1=0.541 cost=0.208 reward=0.489  vs best fixed: -0.011 [-0.021,-0.003] p=0.004
+  gain_router_emb        F1=0.547 cost=0.222 reward=0.491  vs best fixed: -0.010 [-0.019,-0.000] p=0.042
+  gain_router_hidden     F1=0.544 cost=0.235 reward=0.485  vs best fixed: -0.015 [-0.028,-0.004] p=0.008
+  proposed_mlp           F1=0.550 cost=0.349 reward=0.462  vs best fixed: -0.038 [-0.052,-0.025] p=0.000
+  proposed               F1=0.548 cost=0.190 reward=0.500  vs best fixed: -0.001 [-0.006,+0.004] p=0.899
+  abl_no_complexity      F1=0.549 cost=0.192 reward=0.501  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_no_stop_loop       F1=0.546 cost=0.189 reward=0.499  vs best fixed: -0.002 [-0.010,+0.006] p=0.649
+  abl_no_filter          F1=0.547 cost=0.196 reward=0.498  vs best fixed: -0.002 [-0.010,+0.005] p=0.526
+  abl_no_warm_start      F1=0.549 cost=0.192 reward=0.501  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_hard_labels        F1=0.549 cost=0.192 reward=0.501  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+--- lambda=0.75: oracle headroom over best fixed = +0.134 ---
+  fixed_direct           F1=0.216 cost=0.019 reward=0.202
+  fixed_basic            F1=0.549 cost=0.192 reward=0.405
+  fixed_moderate         F1=0.554 cost=0.487 reward=0.189
+  fixed_multi            F1=0.545 cost=0.972 reward=-0.184
+  heuristic_routing      F1=0.534 cost=0.389 reward=0.242  vs best fixed: -0.162 [-0.195,-0.132] p=0.000
+  adaptive_rag_style     F1=0.496 cost=0.149 reward=0.384  vs best fixed: -0.021 [-0.042,-0.000] p=0.050
+  ladder                 F1=0.540 cost=0.189 reward=0.399  vs best fixed: -0.006 [-0.017,+0.005] p=0.303
+  gain_router            F1=0.540 cost=0.182 reward=0.404  vs best fixed: -0.001 [-0.013,+0.011] p=0.856
+  gain_router_emb        F1=0.546 cost=0.180 reward=0.411  vs best fixed: +0.006 [-0.005,+0.018] p=0.299
+  gain_router_hidden     F1=0.549 cost=0.189 reward=0.407  vs best fixed: +0.002 [-0.009,+0.013] p=0.714
+  proposed_mlp           F1=0.542 cost=0.184 reward=0.404  vs best fixed: -0.000 [-0.011,+0.011] p=0.975
+  proposed               F1=0.543 cost=0.182 reward=0.406  vs best fixed: +0.001 [-0.012,+0.015] p=0.833
+  abl_no_complexity      F1=0.549 cost=0.192 reward=0.405  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_no_stop_loop       F1=0.537 cost=0.180 reward=0.402  vs best fixed: -0.002 [-0.016,+0.012] p=0.706
+  abl_no_filter          F1=0.543 cost=0.185 reward=0.404  vs best fixed: -0.000 [-0.012,+0.011] p=0.943
+  abl_no_warm_start      F1=0.549 cost=0.192 reward=0.405  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_hard_labels        F1=0.547 cost=0.190 reward=0.405  vs best fixed: -0.000 [-0.006,+0.007] p=0.963
+--- lambda=1.5: oracle headroom over best fixed = +0.179 ---
+  fixed_direct           F1=0.216 cost=0.019 reward=0.188
+  fixed_basic            F1=0.549 cost=0.192 reward=0.260
+  fixed_moderate         F1=0.554 cost=0.487 reward=-0.177
+  fixed_multi            F1=0.545 cost=0.972 reward=-0.913
+  heuristic_routing      F1=0.534 cost=0.389 reward=-0.050  vs best fixed: -0.310 [-0.359,-0.264] p=0.000
+  adaptive_rag_style     F1=0.496 cost=0.149 reward=0.272  vs best fixed: +0.011 [-0.010,+0.032] p=0.336
+  ladder                 F1=0.476 cost=0.145 reward=0.258  vs best fixed: -0.002 [-0.027,+0.023] p=0.884
+  gain_router            F1=0.511 cost=0.157 reward=0.276  vs best fixed: +0.015 [-0.004,+0.035] p=0.147
+  gain_router_emb        F1=0.505 cost=0.155 reward=0.272  vs best fixed: +0.012 [-0.009,+0.032] p=0.257
+  gain_router_hidden     F1=0.510 cost=0.165 reward=0.263  vs best fixed: +0.002 [-0.020,+0.024] p=0.849
+  proposed_mlp           F1=0.504 cost=0.155 reward=0.272  vs best fixed: +0.011 [-0.009,+0.032] p=0.305
+  proposed               F1=0.509 cost=0.156 reward=0.275  vs best fixed: +0.014 [-0.006,+0.034] p=0.176
+  abl_no_complexity      F1=0.549 cost=0.192 reward=0.260  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_no_stop_loop       F1=0.502 cost=0.153 reward=0.272  vs best fixed: +0.012 [-0.009,+0.033] p=0.291
+  abl_no_filter          F1=0.515 cost=0.164 reward=0.269  vs best fixed: +0.009 [-0.010,+0.026] p=0.345
+  abl_no_warm_start      F1=0.468 cost=0.148 reward=0.246  vs best fixed: -0.014 [-0.039,+0.011] p=0.259
+  abl_hard_labels        F1=0.533 cost=0.179 reward=0.264  vs best fixed: +0.004 [-0.008,+0.015] p=0.504
+--- lambda=2.0: oracle headroom over best fixed = +0.209 ---
+  fixed_direct           F1=0.216 cost=0.019 reward=0.178
+  fixed_basic            F1=0.549 cost=0.192 reward=0.164
+  fixed_moderate         F1=0.554 cost=0.487 reward=-0.420
+  fixed_multi            F1=0.545 cost=0.972 reward=-1.399
+  heuristic_routing      F1=0.534 cost=0.389 reward=-0.244  vs best fixed: -0.424 [-0.496,-0.354] p=0.000
+  adaptive_rag_style     F1=0.496 cost=0.149 reward=0.197  vs best fixed: +0.018 [-0.017,+0.051] p=0.308
+  ladder                 F1=0.317 cost=0.069 reward=0.180  vs best fixed: +0.000 [-0.016,+0.017] p=0.962
+  gain_router            F1=0.383 cost=0.099 reward=0.184  vs best fixed: +0.005 [-0.029,+0.038] p=0.794
+  gain_router_emb        F1=0.393 cost=0.099 reward=0.194  vs best fixed: +0.015 [-0.017,+0.047] p=0.348
+  gain_router_hidden     F1=0.436 cost=0.127 reward=0.183  vs best fixed: +0.004 [-0.030,+0.036] p=0.802
+  proposed_mlp           F1=0.390 cost=0.105 reward=0.181  vs best fixed: +0.002 [-0.032,+0.036] p=0.918
+  proposed               F1=0.403 cost=0.107 reward=0.190  vs best fixed: +0.010 [-0.017,+0.037] p=0.472
+  abl_no_complexity      F1=0.332 cost=0.076 reward=0.179  vs best fixed: +0.000 [+0.000,+0.000] p=1.000
+  abl_no_stop_loop       F1=0.351 cost=0.081 reward=0.189  vs best fixed: +0.010 [-0.021,+0.043] p=0.561
+  abl_no_filter          F1=0.386 cost=0.103 reward=0.179  vs best fixed: +0.000 [-0.019,+0.020] p=0.980
+  abl_no_warm_start      F1=0.391 cost=0.105 reward=0.181  vs best fixed: +0.002 [-0.016,+0.020] p=0.861
+  abl_hard_labels        F1=0.519 cost=0.171 reward=0.177  vs best fixed: -0.002 [-0.040,+0.037] p=0.914
+
+by hops (proposed vs fixed_multi):
+  hops=1 n=150: proposed F1=0.636 cost=0.207 | multi F1=0.659 cost=0.999
+  hops=2 n=300: proposed F1=0.496 cost=0.170 | multi F1=0.489 cost=0.959
+
+BY DATASET (mean reward at lambda=0.75; oracle = per-query best fixed tier, an upper bound):
+  hotpotqa   n=  300 best fixed 0.366 | oracle 0.516 | proposed=0.369 gain_router=0.365 gain_router_emb=0.375 adaptive_rag_style=0.338
+  squad      n=  150 best fixed 0.481 | oracle 0.583 | proposed=0.481 gain_router=0.481 gain_router_emb=0.482 adaptive_rag_style=0.476
+
+RQ4 - does the ranking of methods depend on how cost is measured? (Kendall tau of the method ranking vs the default cost model; 1 = same ranking)
+  lambda=0.25: tau vs default: calls_only=+0.84, tokens_only=+0.94, latency_only=+0.91 | best method: default=fixed_basic, calls_only=fixed_basic, tokens_only=fixed_basic, latency_only=fixed_basic
+  lambda=0.75: tau vs default: calls_only=+0.57, tokens_only=+0.73, latency_only=+0.67 | best method: default=gain_router_emb, calls_only=gain_router_hidden, tokens_only=gain_router_emb, latency_only=gain_router_emb
+  lambda=1.5: tau vs default: calls_only=+0.60, tokens_only=+0.61, latency_only=+0.49 | best method: default=gain_router, calls_only=ladder, tokens_only=gain_router, latency_only=fixed_basic
+
+PREDICTABILITY CEILING (cross-validated, all questions of this setting):
+queries=600  tier mean F1 (D/B/M/X)=[0.208, 0.543, 0.552, 0.541]  mean cost=[0.019, 0.193, 0.488, 0.974]  conf coverage=100%
+--- lambda=0.0: best fixed 0.545 | oracle 0.691 | headroom +0.146 | NULL (shuffled features): best 'captured' by chance = 3.2% ---
+   ridge:complexity               reward 0.559  vs best fixed +0.015 [-0.004,+0.033]  captured  10.1% of headroom
+   ridge:complexity+probes        reward 0.551  vs best fixed +0.007 [-0.011,+0.026]  captured   4.7% of headroom
+   tuned:complexity               reward 0.551  vs best fixed +0.007 [-0.009,+0.021]  captured   4.6% of headroom
+   knn:all                        reward 0.551  vs best fixed +0.006 [-0.012,+0.024]  captured   4.2% of headroom
+   tuned:complexity+probes        reward 0.550  vs best fixed +0.006 [-0.011,+0.023]  captured   3.9% of headroom
+   ridge:all+hidden16             reward 0.550  vs best fixed +0.005 [-0.014,+0.025]  captured   3.7% of headroom
+   ridge:complexity+emb           reward 0.549  vs best fixed +0.005 [-0.016,+0.024]  captured   3.4% of headroom
+   knn:complexity+emb             reward 0.548  vs best fixed +0.004 [-0.016,+0.023]  captured   2.6% of headroom
+   knn:complexity+probes          reward 0.548  vs best fixed +0.004 [-0.015,+0.023]  captured   2.6% of headroom
+   knn:all+hidden16               reward 0.547  vs best fixed +0.003 [-0.014,+0.020]  captured   1.9% of headroom
+   knn:complexity+hidden16        reward 0.547  vs best fixed +0.003 [-0.017,+0.022]  captured   1.8% of headroom
+   tuned:all                      reward 0.546  vs best fixed +0.002 [-0.014,+0.017]  captured   1.2% of headroom
+   tuned:all+hidden16             reward 0.546  vs best fixed +0.001 [-0.013,+0.017]  captured   0.8% of headroom
+   ridge:all                      reward 0.544  vs best fixed -0.000 [-0.019,+0.019]  captured  -0.3% of headroom
+   ridge:complexity+hidden8       reward 0.542  vs best fixed -0.003 [-0.020,+0.015]  captured  -1.8% of headroom
+   knn:complexity                 reward 0.541  vs best fixed -0.003 [-0.020,+0.014]  captured  -2.2% of headroom
+   ridge:complexity+hidden16      reward 0.541  vs best fixed -0.003 [-0.023,+0.016]  captured  -2.4% of headroom
+   tuned:complexity+emb           reward 0.539  vs best fixed -0.005 [-0.022,+0.011]  captured  -3.5% of headroom
+   tuned:complexity+hidden16      reward 0.538  vs best fixed -0.006 [-0.024,+0.011]  captured  -4.3% of headroom
+   tuned:complexity+hidden8       reward 0.535  vs best fixed -0.009 [-0.027,+0.008]  captured  -6.5% of headroom
+   knn:complexity+hidden8         reward 0.532  vs best fixed -0.012 [-0.033,+0.006]  captured  -8.5% of headroom
+--- lambda=0.25: best fixed 0.494 | oracle 0.635 | headroom +0.141 | NULL (shuffled features): best 'captured' by chance = -0.1% ---
+   ridge:complexity+probes        reward 0.494  vs best fixed -0.000 [-0.004,+0.004]  captured  -0.0% of headroom
+   ridge:complexity               reward 0.494  vs best fixed -0.001 [-0.004,+0.003]  captured  -0.5% of headroom
+   tuned:complexity+emb           reward 0.493  vs best fixed -0.001 [-0.004,+0.000]  captured  -1.1% of headroom
+   tuned:all                      reward 0.492  vs best fixed -0.003 [-0.006,-0.000]  captured  -2.1% of headroom
+   tuned:complexity+probes        reward 0.490  vs best fixed -0.004 [-0.009,-0.000]  captured  -3.1% of headroom
+   tuned:complexity               reward 0.490  vs best fixed -0.005 [-0.011,+0.001]  captured  -3.4% of headroom
+   ridge:complexity+emb           reward 0.490  vs best fixed -0.005 [-0.010,-0.000]  captured  -3.4% of headroom
+   tuned:complexity+hidden8       reward 0.489  vs best fixed -0.005 [-0.009,-0.001]  captured  -3.8% of headroom
+   ridge:all                      reward 0.489  vs best fixed -0.005 [-0.013,+0.002]  captured  -3.8% of headroom
+   knn:complexity+probes          reward 0.487  vs best fixed -0.007 [-0.016,+0.002]  captured  -5.1% of headroom
+   knn:complexity                 reward 0.486  vs best fixed -0.008 [-0.017,+0.001]  captured  -5.8% of headroom
+   knn:complexity+hidden16        reward 0.485  vs best fixed -0.009 [-0.019,+0.000]  captured  -6.7% of headroom
+   tuned:complexity+hidden16      reward 0.484  vs best fixed -0.010 [-0.017,-0.003]  captured  -7.2% of headroom
+   ridge:complexity+hidden8       reward 0.484  vs best fixed -0.010 [-0.019,-0.003]  captured  -7.4% of headroom
+   knn:complexity+emb             reward 0.483  vs best fixed -0.011 [-0.018,-0.004]  captured  -8.0% of headroom
+   tuned:all+hidden16             reward 0.482  vs best fixed -0.012 [-0.018,-0.008]  captured  -8.9% of headroom
+   knn:complexity+hidden8         reward 0.481  vs best fixed -0.013 [-0.021,-0.005]  captured  -9.2% of headroom
+   knn:all                        reward 0.481  vs best fixed -0.013 [-0.021,-0.006]  captured  -9.3% of headroom
+   knn:all+hidden16               reward 0.479  vs best fixed -0.015 [-0.026,-0.006]  captured -10.9% of headroom
+   ridge:all+hidden16             reward 0.472  vs best fixed -0.022 [-0.034,-0.011]  captured -16.0% of headroom
+   ridge:complexity+hidden16      reward 0.472  vs best fixed -0.023 [-0.034,-0.012]  captured -16.1% of headroom
+--- lambda=0.75: best fixed 0.398 | oracle 0.538 | headroom +0.140 | NULL (shuffled features): best 'captured' by chance = 1.4% ---
+   ridge:complexity+hidden8       reward 0.405  vs best fixed +0.007 [-0.005,+0.018]  captured   4.8% of headroom
+   ridge:complexity+probes        reward 0.402  vs best fixed +0.004 [-0.003,+0.011]  captured   2.9% of headroom
+   knn:all+hidden16               reward 0.401  vs best fixed +0.003 [-0.007,+0.013]  captured   2.2% of headroom
+   knn:all                        reward 0.401  vs best fixed +0.003 [-0.006,+0.012]  captured   2.0% of headroom
+   tuned:complexity+probes        reward 0.401  vs best fixed +0.003 [-0.003,+0.009]  captured   2.0% of headroom
+   knn:complexity+hidden8         reward 0.401  vs best fixed +0.003 [-0.008,+0.014]  captured   2.0% of headroom
+   tuned:all                      reward 0.401  vs best fixed +0.003 [-0.002,+0.008]  captured   1.9% of headroom
+   knn:complexity+hidden16        reward 0.401  vs best fixed +0.003 [-0.008,+0.013]  captured   1.8% of headroom
+   knn:complexity                 reward 0.400  vs best fixed +0.002 [-0.008,+0.012]  captured   1.5% of headroom
+   knn:complexity+emb             reward 0.400  vs best fixed +0.002 [-0.006,+0.010]  captured   1.5% of headroom
+   tuned:complexity+emb           reward 0.400  vs best fixed +0.002 [-0.001,+0.006]  captured   1.4% of headroom
+   knn:complexity+probes          reward 0.400  vs best fixed +0.002 [-0.010,+0.012]  captured   1.4% of headroom
+   tuned:complexity+hidden8       reward 0.400  vs best fixed +0.002 [-0.008,+0.010]  captured   1.2% of headroom
+   tuned:complexity               reward 0.399  vs best fixed +0.001 [-0.007,+0.008]  captured   0.7% of headroom
+   ridge:all                      reward 0.398  vs best fixed +0.000 [-0.009,+0.010]  captured   0.2% of headroom
+   ridge:complexity+hidden16      reward 0.398  vs best fixed -0.000 [-0.013,+0.013]  captured  -0.1% of headroom
+   ridge:complexity               reward 0.398  vs best fixed -0.001 [-0.006,+0.005]  captured  -0.4% of headroom
+   ridge:all+hidden16             reward 0.397  vs best fixed -0.001 [-0.014,+0.012]  captured  -0.7% of headroom
+   ridge:complexity+emb           reward 0.397  vs best fixed -0.001 [-0.009,+0.007]  captured  -0.8% of headroom
+   tuned:all+hidden16             reward 0.397  vs best fixed -0.001 [-0.010,+0.007]  captured  -1.0% of headroom
+   tuned:complexity+hidden16      reward 0.396  vs best fixed -0.002 [-0.011,+0.007]  captured  -1.3% of headroom
+--- lambda=1.5: best fixed 0.254 | oracle 0.437 | headroom +0.183 | NULL (shuffled features): best 'captured' by chance = 0.6% ---
+   tuned:complexity+probes        reward 0.280  vs best fixed +0.026 [+0.009,+0.043]  captured  14.3% of headroom  *
+   tuned:complexity+hidden8       reward 0.275  vs best fixed +0.022 [+0.007,+0.037]  captured  11.8% of headroom  *
+   knn:complexity+hidden8         reward 0.275  vs best fixed +0.021 [+0.006,+0.037]  captured  11.7% of headroom  *
+   ridge:complexity+probes        reward 0.275  vs best fixed +0.021 [+0.003,+0.041]  captured  11.6% of headroom  *
+   knn:complexity+hidden16        reward 0.273  vs best fixed +0.019 [+0.004,+0.035]  captured  10.6% of headroom  *
+   knn:all+hidden16               reward 0.273  vs best fixed +0.019 [+0.003,+0.036]  captured  10.4% of headroom  *
+   ridge:complexity+hidden16      reward 0.272  vs best fixed +0.018 [-0.000,+0.038]  captured   9.9% of headroom
+   tuned:all+hidden16             reward 0.272  vs best fixed +0.018 [+0.003,+0.032]  captured   9.8% of headroom  *
+   knn:complexity+probes          reward 0.271  vs best fixed +0.017 [-0.001,+0.034]  captured   9.5% of headroom
+   ridge:complexity+hidden8       reward 0.271  vs best fixed +0.017 [-0.002,+0.035]  captured   9.5% of headroom
+   knn:all                        reward 0.270  vs best fixed +0.017 [-0.000,+0.035]  captured   9.1% of headroom
+   ridge:all+hidden16             reward 0.270  vs best fixed +0.016 [-0.004,+0.037]  captured   8.9% of headroom
+   tuned:complexity+hidden16      reward 0.269  vs best fixed +0.016 [+0.000,+0.031]  captured   8.6% of headroom  *
+   knn:complexity+emb             reward 0.268  vs best fixed +0.014 [-0.001,+0.030]  captured   7.7% of headroom
+   tuned:all                      reward 0.267  vs best fixed +0.013 [-0.002,+0.030]  captured   7.1% of headroom
+   ridge:complexity               reward 0.267  vs best fixed +0.013 [-0.004,+0.029]  captured   7.1% of headroom
+   ridge:all                      reward 0.266  vs best fixed +0.012 [-0.007,+0.032]  captured   6.6% of headroom
+   tuned:complexity+emb           reward 0.263  vs best fixed +0.009 [-0.006,+0.022]  captured   4.9% of headroom
+   tuned:complexity               reward 0.262  vs best fixed +0.008 [-0.007,+0.025]  captured   4.6% of headroom
+   knn:complexity                 reward 0.259  vs best fixed +0.005 [-0.013,+0.021]  captured   2.8% of headroom
+   ridge:complexity+emb           reward 0.257  vs best fixed +0.004 [-0.015,+0.021]  captured   2.0% of headroom
+--- lambda=2.0: best fixed 0.171 | oracle 0.384 | headroom +0.213 | NULL (shuffled features): best 'captured' by chance = 3.3% ---
+   tuned:complexity+hidden8       reward 0.204  vs best fixed +0.033 [+0.006,+0.060]  captured  15.5% of headroom  *
+   knn:complexity+hidden8         reward 0.201  vs best fixed +0.030 [+0.002,+0.058]  captured  14.3% of headroom  *
+   knn:all                        reward 0.201  vs best fixed +0.030 [+0.003,+0.057]  captured  14.2% of headroom  *
+   tuned:complexity+hidden16      reward 0.200  vs best fixed +0.030 [+0.002,+0.056]  captured  13.9% of headroom  *
+   knn:complexity+hidden16        reward 0.200  vs best fixed +0.029 [+0.002,+0.057]  captured  13.8% of headroom  *
+   knn:all+hidden16               reward 0.199  vs best fixed +0.029 [+0.002,+0.058]  captured  13.4% of headroom  *
+   ridge:complexity+hidden8       reward 0.199  vs best fixed +0.028 [+0.002,+0.055]  captured  13.0% of headroom  *
+   ridge:all+hidden16             reward 0.198  vs best fixed +0.028 [-0.000,+0.054]  captured  13.0% of headroom
+   ridge:complexity+probes        reward 0.198  vs best fixed +0.027 [+0.004,+0.054]  captured  12.9% of headroom  *
+   ridge:all                      reward 0.196  vs best fixed +0.026 [+0.001,+0.051]  captured  12.0% of headroom  *
+   tuned:complexity+probes        reward 0.196  vs best fixed +0.025 [-0.000,+0.051]  captured  11.9% of headroom
+   tuned:all                      reward 0.194  vs best fixed +0.023 [-0.004,+0.046]  captured  10.8% of headroom
+   tuned:all+hidden16             reward 0.193  vs best fixed +0.022 [-0.006,+0.051]  captured  10.4% of headroom
+   ridge:complexity+hidden16      reward 0.193  vs best fixed +0.022 [-0.004,+0.047]  captured  10.4% of headroom
+   knn:complexity+emb             reward 0.192  vs best fixed +0.021 [-0.007,+0.047]  captured   9.7% of headroom
+   knn:complexity+probes          reward 0.190  vs best fixed +0.020 [-0.007,+0.049]  captured   9.2% of headroom
+   ridge:complexity+emb           reward 0.189  vs best fixed +0.018 [-0.008,+0.044]  captured   8.5% of headroom
+   tuned:complexity+emb           reward 0.185  vs best fixed +0.014 [-0.012,+0.038]  captured   6.6% of headroom
+   tuned:complexity               reward 0.180  vs best fixed +0.009 [-0.018,+0.035]  captured   4.4% of headroom
+   ridge:complexity               reward 0.180  vs best fixed +0.009 [-0.017,+0.036]  captured   4.2% of headroom
+   knn:complexity                 reward 0.178  vs best fixed +0.008 [-0.019,+0.033]  captured   3.5% of headroom
+
+* = CI above 0 (out-of-fold, best fixed tier re-chosen inside every fold). 'captured' = share of the oracle-minus-best-fixed gap.
